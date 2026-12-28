@@ -1,0 +1,14 @@
+{
+  "application-register.sql": "633b420a5f5f0cf015830cb00a4cb0954dccf63a74edca63e5121020ab36dc04",
+  "asset-dictionary.xlsx": "d2b9e831a247fb11f21f41663babcbe9ff30fae483f5d3ba3ec771ae2089bb60",
+  "code-scan.sarif.json": "12f54a8f9a95e82864200784cf1245d4067aa28128e0ab2ea385c0bd4bd97b3b",
+  "cryptography-policy.txt": "8c9eb767336a7281de5743caba22f11010cb008c7a0c36d7cb8d824967dc05c0",
+  "glossary-export.xlsx": "a33225644e3d7cdcac307a3c426aab852a83d3dfe99855dda47c351c02741583",
+  "payment-gateway.cbom.json": "d4e912025cd126a02ecbf7e0348d9e5d35d8eab153ec6af5bccb03a59d21fe99",
+  "payment-gateway.sbom.json": "590badd226be1619e6bf86f722d92ec518bee98a29879b6c444603a11e576d90",
+  "record.json": "d367585f687a914d74c8ed17062ea477315bbe1623cf51073629ea82e292c954",
+  "recording.json": "8bbe0fe35d794de2c6f6cb234a5c14f965cec742b31717b6a698a9c2f9f9a3a5",
+  "security-glossary.xlsx": "4e020ee548bdc1b6f0b85cc23cf4d7757b988f74a0662cd07d3d01c92c056d4c",
+  "settlement-service.spdx.json": "9432612016818774526cf0e0fa2de6bd0be7077b1e3203b5ffc9127fb2a93116",
+  "stated-obligation.json": "5e23e31c7e6c30dab2c3bf55a8d06b481b3a1ea93b037a2c33e6f2eef7e1915a"
+}

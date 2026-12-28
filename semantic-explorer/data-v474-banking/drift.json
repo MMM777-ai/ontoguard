@@ -1,0 +1,75 @@
+{
+  "contract": "OG_SEMANTIC_DATA_CONTRACT_DRIFT_V1",
+  "contract_id": "semantic-data-contract:01c369ab48b9dfd8f30c4b88774d70b2f96b7e7774c9952ab4af74732870a911",
+  "from_version": 1,
+  "to_version": 1,
+  "from_content_sha256": "sha256:1f47b64949bf23ae90c18f196a9865a4abf5f806066e909a0c655a69b57dca71",
+  "to_content_sha256": "sha256:1c1a1bd31e33736330a628abf57e30184e4ac2bbeb781a2739f9e24a20511d28",
+  "changed": true,
+  "breaking_change": true,
+  "events": [
+    {
+      "field_key": "Borrower Identifier",
+      "drift_type": "SEMANTIC_DRIFT",
+      "change": "SEMANTIC_IDENTITY_OR_CLASSIFICATION_CHANGED",
+      "details": {
+        "semantic_owner_id": [
+          "term:5bb5e4600ba7e3d857d4669b3f20340ac26b80f761bf3e47132e05935e81a97f",
+          "term:3f7c79d3293dcdcc3584539b8e78c67b5b679d369dae6832bf4972d871b6958d"
+        ]
+      },
+      "breaking": true
+    },
+    {
+      "field_key": "Interest Rate",
+      "drift_type": "STRUCTURAL_DRIFT",
+      "change": "FIELD_REMOVED",
+      "breaking": true
+    },
+    {
+      "field_key": "Loan Identifier",
+      "drift_type": "SEMANTIC_DRIFT",
+      "change": "SEMANTIC_IDENTITY_OR_CLASSIFICATION_CHANGED",
+      "details": {
+        "semantic_owner_id": [
+          "term:5bb5e4600ba7e3d857d4669b3f20340ac26b80f761bf3e47132e05935e81a97f",
+          "term:3f7c79d3293dcdcc3584539b8e78c67b5b679d369dae6832bf4972d871b6958d"
+        ]
+      },
+      "breaking": true
+    },
+    {
+      "field_key": "Maturity Date",
+      "drift_type": "SEMANTIC_DRIFT",
+      "change": "SEMANTIC_IDENTITY_OR_CLASSIFICATION_CHANGED",
+      "details": {
+        "semantic_owner_id": [
+          "term:5bb5e4600ba7e3d857d4669b3f20340ac26b80f761bf3e47132e05935e81a97f",
+          "term:3f7c79d3293dcdcc3584539b8e78c67b5b679d369dae6832bf4972d871b6958d"
+        ]
+      },
+      "breaking": true
+    },
+    {
+      "field_key": "Principal Amount",
+      "drift_type": "DEFINITION_DRIFT",
+      "change": "BUSINESS_MEANING_CHANGED",
+      "from": "The outstanding amount of loan principal excluding accrued interest and charges.",
+      "to": "The outstanding amount of loan principal including capitalized interest but excluding other charges.",
+      "breaking": true
+    },
+    {
+      "field_key": "Principal Amount",
+      "drift_type": "SEMANTIC_DRIFT",
+      "change": "SEMANTIC_IDENTITY_OR_CLASSIFICATION_CHANGED",
+      "details": {
+        "semantic_owner_id": [
+          "term:5bb5e4600ba7e3d857d4669b3f20340ac26b80f761bf3e47132e05935e81a97f",
+          "term:3f7c79d3293dcdcc3584539b8e78c67b5b679d369dae6832bf4972d871b6958d"
+        ]
+      },
+      "breaking": true
+    }
+  ],
+  "drift_sha256": "sha256:5e458f0da771e53081e18de19c2db8d3ada318d8c098e678035bbfa9bf20e827"
+}

@@ -1,0 +1,26 @@
+{
+  "release": "1.89.474",
+  "wheel_sha256": "d12bf5fb4f4c71df6d6376e99f02008213111098823b693cb617f4d19ce19406",
+  "run_id": "749cc75903364db99e78865c3cd23d42",
+  "compiled_generation_id": "compiled-generation:749cc75903364db99e78865c3cd23d42",
+  "publication_id": "publication:749cc75903364db99e78865c3cd23d42",
+  "recorded": "2026-12-27",
+  "sources_retained": 8,
+  "sources_semantically_parsed": 8,
+  "concepts": 22,
+  "relationships": 17,
+  "needs_resolution": 2,
+  "export_check": "PASS",
+  "exports_checked": 17,
+  "scope": "Synthetic sources processed by the production release. Inventory and scan files were read through the production JSON profile; published concepts come from the two glossaries and the register. Results are exported in the 17 production formats.",
+  "source_sha256": {
+    "application-register.sql": "633b420a5f5f0cf015830cb00a4cb0954dccf63a74edca63e5121020ab36dc04",
+    "asset-dictionary.xlsx": "d2b9e831a247fb11f21f41663babcbe9ff30fae483f5d3ba3ec771ae2089bb60",
+    "code-scan.sarif.json": "12f54a8f9a95e82864200784cf1245d4067aa28128e0ab2ea385c0bd4bd97b3b",
+    "cryptography-policy.txt": "8c9eb767336a7281de5743caba22f11010cb008c7a0c36d7cb8d824967dc05c0",
+    "payment-gateway.cbom.json": "d4e912025cd126a02ecbf7e0348d9e5d35d8eab153ec6af5bccb03a59d21fe99",
+    "payment-gateway.sbom.json": "590badd226be1619e6bf86f722d92ec518bee98a29879b6c444603a11e576d90",
+    "security-glossary.xlsx": "4e020ee548bdc1b6f0b85cc23cf4d7757b988f74a0662cd07d3d01c92c056d4c",
+    "settlement-service.spdx.json": "9432612016818774526cf0e0fa2de6bd0be7077b1e3203b5ffc9127fb2a93116"
+  }
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "id": "conflict:41ee4f7ab5fef26ec13ea2c8dd918870a400ac2b440584fafa7c982edc4def3e",
+    "type": "source_boundary",
+    "standing": "CONFLICTING",
+    "resolution_status": "RESOLVED",
+    "concept_ids": [
+      "structural-concept:7740e3bd9ccbf9d692c2bb7d2195da56fa8d071205c19c501c8040d6565a289f",
+      "structural-concept:2c10f25f92600d6c066a0c40f023131747fe75379216267f861dc03f9db3414f"
+    ],
+    "reason": "same-label senses asserted by different sources are kept as separate source-denoted ConceptSenses"
+  },
+  {
+    "id": "conflict:4f7de558320128fc088d407d18f7e10edb9a6674ba8ebd7f2665e3e875d65400",
+    "type": "source_boundary",
+    "standing": "CONFLICTING",
+    "resolution_status": "RESOLVED",
+    "concept_ids": [
+      "structural-concept:692230da18a9587c72ecf80a458bb6fc2f55fdbd3dff423934429706f68ad2e9",
+      "structural-concept:89e4d53e5d0c1556ad4288c0c22636e497aae5205cdc9b9e566cdef35c8e2ee4"
+    ],
+    "reason": "same-label senses asserted by different sources are kept as separate source-denoted ConceptSenses"
+  },
+  {
+    "id": "conflict:d68fed74991fddd64697854d284bc8b327e1ec84193c1025745ad28428b42869",
+    "type": "source_boundary",
+    "standing": "CONFLICTING",
+    "resolution_status": "RESOLVED",
+    "concept_ids": [
+      "structural-concept:f5bcab06921d49652daf9fe0e738f7177e50e575422a5af31f46ee1413bcbf98"
+    ],
+    "reason": "same-label senses asserted by different sources are kept as separate source-denoted ConceptSenses"
+  }
+]

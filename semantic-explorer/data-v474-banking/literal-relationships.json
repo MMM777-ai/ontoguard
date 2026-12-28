@@ -1,0 +1,198 @@
+[
+  {
+    "relationship_id": "relationship:0010b6679852470322c69e1cd115e776cf933b447ef4d6f356ebb83efc0d625b",
+    "subject_label": "Payment Authorization",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:123d89d798915d99ab13437cb2e48f75eb72899a2be16fab3fbae0154637c244",
+    "subject_label": "Credit Exposure",
+    "object_literal": "Credit Risk",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:15173be7e33e7663dc0c141437181f29f0df63a29f2e3785338a84b137eb10ea",
+    "subject_label": "Settlement",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:243ee33bbc08c33e6390433d85fe3bdccc7890210ee53c99abc8ed5bbfc1a3b1",
+    "subject_label": "Payment Execution",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:288f101d44dabeff72ec84b8143bff44130bf6d651a44586bd317a601330b726",
+    "subject_label": "Due Date",
+    "object_literal": "Lending",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:2a3ed0d0dcf470e7fb8e0a609af668f914e1a54815a76669d567e9ab32b1fd3f",
+    "subject_label": "Repayment Schedule",
+    "object_literal": "Lending",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:37cb52b212181f123dada1855d0310ddda2aa495afd943b7ccb2caee1ab77ae0",
+    "subject_label": "Repayment Obligation",
+    "object_literal": "Lending",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:3f56068011497aeb1a4f7761280d46c6b34aba7235d47aed5946d15dd8a76e36",
+    "subject_label": "Settlement Date",
+    "object_literal": "Repayment",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:4fef8bcdc8d105495f2d4d33cf02a227e810e5d4f90d81e07101cb00540f1b84",
+    "subject_label": "Principal Balance",
+    "object_literal": "Loan Accounting",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:513230593b970f719ce371eee23e5ab0badf1b86c27970befb013070beada190",
+    "subject_label": "Payment Reversal",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:531ef70962d9e3260f9f6fc5f6122342b6a7cbfbb52a16e6dc848aa561e41aca",
+    "subject_label": "Borrower",
+    "object_literal": "Lending",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:5c2da98492daeceb2e422b300cbe68418cdbda221448fc11f1af146effb2d975",
+    "subject_label": "Currency Code",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:5ed6e3bc252a40e90b28cbbc2970e3a8c83f6d44a832c7d235796493ff6cbb23",
+    "subject_label": "Payment Reversal",
+    "object_literal": "Payment Execution",
+    "relationship_type": "PART_OF",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:65c9e4d74ad7af54822b8d05b633d28796d576164c7a34b2387e5a2c94e7278e",
+    "subject_label": "Payment Reversal",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:6c1142468378196b1289c6a3b1aafd0231ad8f9ff14cce3ad408719e8600de40",
+    "subject_label": "Loan Agreement",
+    "object_literal": "Lending",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:8c86bb11ce4bc98a8f608e62e896d3db68c16d8153b96b2ef4cb7f6df4b49681",
+    "subject_label": "Delinquency",
+    "object_literal": "Credit Risk",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:9dbe9c44f203ad191c9aba5d336f5eae2ed5ab228a458970455464889ee44cec",
+    "subject_label": "Payment Submission",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:a33d42e8af3f59ec29128440596c2be9b10a10b7d3506794d59304cdcbd65cda",
+    "subject_label": "Payment Instruction",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:c67272e46f14b79200b309a09ea66410bc6056341e1c32bbcb95c40e3c96865b",
+    "subject_label": "Payment Settlement",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:c7431254b7aa010e433903c288d1421588083433b1fb3d4cef5940400af50721",
+    "subject_label": "Payment Instruction",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:c74c70609a24084dea6468a88dd61491a040817801a363cd137a2dc01437858e",
+    "subject_label": "Payment Identifier",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:c78dfb4b8efe69941db156ec1cc670949dd8563087a3b1b2677b3f634f9d11b5",
+    "subject_label": "Settlement",
+    "object_literal": "Insurance Claims",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:d2d98d69bab364041aa178436459886e0101a3a51eac542b88aeddecf8f72e4c",
+    "subject_label": "Loan Identifier",
+    "object_literal": "Lending",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:d3e25ad32a28fe8f6d836ffd6fc38fd3ec34382af0e5c68b0aa7189f32c0bd9e",
+    "subject_label": "Payment Instruction",
+    "object_literal": "Payment Authorization",
+    "relationship_type": "PART_OF",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:e2eb0945add36e6ec770dbb202b1c6af8b4d14e17d1d34df5a9c572686deab73",
+    "subject_label": "Lender",
+    "object_literal": "Lending",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:eb8ea6f0904c14e69c2f057b9a42d8e57afd09802639cd2fc2309c8c6dd4de13",
+    "subject_label": "Payment Settlement",
+    "object_literal": "Payments",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:f4ef0130c71c4e5ca862ca72d37dc2f3cb0831cd2d1f8738b5bf4d52e07e1407",
+    "subject_label": "Interest Accrual",
+    "object_literal": "Loan Accounting",
+    "relationship_type": "IN_DOMAIN",
+    "semantic_standing": "CANDIDATE"
+  },
+  {
+    "relationship_id": "relationship:fb56248945dcf338b9b33ea7995e280d07d324043e2dd61a88683ecb6e881aaf",
+    "subject_label": "Payment Settlement",
+    "object_literal": "Payment Execution",
+    "relationship_type": "PART_OF",
+    "semantic_standing": "CANDIDATE"
+  }
+]

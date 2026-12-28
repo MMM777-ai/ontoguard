@@ -1,0 +1,121 @@
+{
+  "run_id": "5ed231419f3b4d8c959a6ca0bc062bb6",
+  "release": "1.89.474",
+  "files": [
+    {
+      "name": "business-glossary.xlsx",
+      "length": 27209,
+      "sha256": "5dbb3609818562236f7d627702835a4226118719c861a23f260d7af19d3c2d45"
+    },
+    {
+      "name": "business-ontology.ttl",
+      "length": 15680,
+      "sha256": "bbb9d37b133bb7ab9bcd90e764fa9a4521a98046995529ab55a9236bea04c862"
+    },
+    {
+      "name": "concepts.jsonl",
+      "length": 90956,
+      "sha256": "0d3acf1f9af688b67577dbb75bc3698207b40363c2329072ff1758a13b32c253"
+    },
+    {
+      "name": "conflicts.json",
+      "length": 1475,
+      "sha256": "d59d4f2b771da0cc0a7db2293ced0efe11e7a0e42fa73c8aa671f2d7ac6139cd"
+    },
+    {
+      "name": "dataset.json",
+      "length": 224571,
+      "sha256": "89493add4d9b23512dc87209e2abb93ad5b939561c7dc1be7775ce1db5670620"
+    },
+    {
+      "name": "drift.json",
+      "length": 2714,
+      "sha256": "d3389a8f4781506381819d1a252dadd5b087d9f1c4b890c516d7b83188a41df5"
+    },
+    {
+      "name": "glossary.xlsx",
+      "length": 6076,
+      "sha256": "a7f1e3a812b43e8062ac09ebf5bbe72ed7954dc8e7aeb27fe55651f37f6b8764"
+    },
+    {
+      "name": "glossary.xlsx.cells.json",
+      "length": 3823,
+      "sha256": "40b8d70a7a883718de514df28e16bdca6af948184c811fdfcde0bccb5a9a4639"
+    },
+    {
+      "name": "legacy-loan-dictionary.xlsx",
+      "length": 5350,
+      "sha256": "aada1a264b1487328630ffff595eb55a3cd11fa2fdddf05dda5da55ba570a920"
+    },
+    {
+      "name": "legacy-loan-dictionary.xlsx.cells.json",
+      "length": 1624,
+      "sha256": "ae1d4313a7fb5a45ee917fb77f4d61a2d80341b2c41a6c4c1e5eb5b220288eb5"
+    },
+    {
+      "name": "lineage.json",
+      "length": 57712,
+      "sha256": "d33addbe8367a586360c08f7ab76ac672620158a86db26da63a01f339449a1f5"
+    },
+    {
+      "name": "literal-relationships.json",
+      "length": 7394,
+      "sha256": "297c76ad88db7fee397db37e736d51b9eb446d427ac525b98d9fdab79f9a0f43"
+    },
+    {
+      "name": "native-contract-catalogue.json",
+      "length": 35182,
+      "sha256": "7ec23afa9834e288e780eba5d8388f3c7eb681f972f7930831d92a7120db46c6"
+    },
+    {
+      "name": "native-validation-receipts.json",
+      "length": 4254,
+      "sha256": "0825b7519a89de58ad9386946e3a112df26c2b4bc865b5be8b61ac563238bd0d"
+    },
+    {
+      "name": "projection-report.json",
+      "length": 741,
+      "sha256": "a579446d8d070cba6281897db6c51834f968e4e79e30ca996e04576b2aa4ea8e"
+    },
+    {
+      "name": "relationships.json",
+      "length": 5244,
+      "sha256": "a1c5994df73896c0d5cb03a1bbbe069366d9543ae4689846ebba0953f77e1f11"
+    },
+    {
+      "name": "repayment-policy.txt",
+      "length": 566,
+      "sha256": "742c809b9942004183d2118b8853e05f009d5d9497115eb82d57adbf8cce1aaa"
+    },
+    {
+      "name": "review.json",
+      "length": 5077,
+      "sha256": "77461e32d91473b3990331894046a58006e84b023cb7393dbbb04d48cef86503"
+    },
+    {
+      "name": "target-banking-model.xlsx",
+      "length": 5325,
+      "sha256": "cff0151fa4c89e24f39537f698028daf02e9ef71d3fbff5d2ffeecc1fc46bf58"
+    },
+    {
+      "name": "target-banking-model.xlsx.cells.json",
+      "length": 1475,
+      "sha256": "6ab540be0791441584110e36fe30fa37d4378dbeaa99253b1be8aa96ff940681"
+    },
+    {
+      "name": "target-schema.sql",
+      "length": 311,
+      "sha256": "516fd6021f1eea4392236d81f5250e68e182fdc5d3739d5547f2705b12cba1b8"
+    },
+    {
+      "name": "treasury.xlsx",
+      "length": 5164,
+      "sha256": "9da251d21ee79e19fedc6dd7e064c613dfee0226a40d0a8d2bb20e48f46f7c04"
+    },
+    {
+      "name": "treasury.xlsx.cells.json",
+      "length": 1146,
+      "sha256": "3685183358071325470e1e5af6313258b2375abec27b9109a99542d72ad19f82"
+    }
+  ]
+}

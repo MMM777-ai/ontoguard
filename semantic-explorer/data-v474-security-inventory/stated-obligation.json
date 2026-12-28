@@ -1,0 +1,48 @@
+{
+  "release": "1.89.474",
+  "run_id": "749cc75903364db99e78865c3cd23d42",
+  "source": "cryptography-policy.txt",
+  "source_text": "The application owner must submit a migration plan before 31 December 2027 if a payment application uses RSA-2048 for signing, unless the security architect has approved a written exception.",
+  "record": {
+    "predicate": "STATED_OBLIGATION",
+    "object": "must submit a migration plan before 31 December 2027 if a payment application uses RSA-2048 for signing unless the security architect has approved a written exception",
+    "modality": "must",
+    "polarity": "POSITIVE",
+    "frame": "constraint",
+    "semantic_standing": "CANDIDATE",
+    "construction_method": "document_stated_proposition",
+    "governing": false,
+    "authorizes": false,
+    "locator": {
+      "byte_end": 422,
+      "byte_start": 231,
+      "character_end": 190,
+      "character_start": 0,
+      "line": 7,
+      "line_end": 7,
+      "location_type": "LINE_RANGE",
+      "source_span_sha256": "sha256:e926729acae1589206a6f16108164cdbf1ccef6b56575fef77c4c76482524a31"
+    },
+    "proposition_id": "semantic-assertion:3c013fd98b4b71d29db1475574c7f1101e45cb7aa44f3d1bc39596e46ec92321",
+    "qualifiers": {
+      "affirmative_fact": false,
+      "conditions": [
+        "before 31 December 2027 if a payment application uses RSA-2048 for signing"
+      ],
+      "exceptions": [
+        "unless the security architect has approved a written exception"
+      ],
+      "governed_object": "migration plan",
+      "instance_asserted": false,
+      "modality": "must",
+      "performer": "application owner",
+      "polarity": "POSITIVE",
+      "proposition_kind": "OBLIGATION",
+      "stated_in": "DOCUMENT_PROSE",
+      "statement_as_written": "The application owner must submit a migration plan before 31 December 2027 if a payment application uses RSA-2048 for signing, unless the security architect has approved a written exception",
+      "subject_reference": "NAMED",
+      "sufficient_condition": false
+    }
+  },
+  "note": "A stated rule. It does not show that the obligation applies, is in force or was met."
+}

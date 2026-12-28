@@ -1,0 +1,307 @@
+@prefix ns1: <https://ontoguard.ai/demo/v474/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ns1:07441102d1735ba8cb61b20a8b8195654b2f42c0f38d83955aed4f734263a650 ns1:object ns1:c5fb921075dd124d579a7ec6abf899859aa406bd0ac98a288ef3708784d4f8ef ;
+    ns1:predicate ns1:EQUIVALENT_TO ;
+    ns1:standing "CANDIDATE" ;
+    ns1:subject ns1:1cdd36279d678931dd736fda8ead269b2b72c690048ab120d45aa529cd0a898a .
+
+ns1:0b9aaaa9140d108de9d85860368406167159aff545ead973a2dff9c6f32f96cf ns1:definition "An organization that advances funds under a loan agreement." ;
+    ns1:domain "Lending" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Lender" .
+
+ns1:0c346c628b26e53e82f95addf92ebf05de6b57e652d6d3c18eb58c55db9ce977 ns1:definition "The identifier of each “repayment”, declared as its primary key." ;
+    ns1:domain "Repayment" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "repayment_id" .
+
+ns1:0da277bc760499b9b988b772fff325945b99d146d6500a729c8ff9e3f18ab36c ns1:definition "The outstanding amount of borrowed principal excluding accrued interest." ;
+    ns1:domain "Loan Accounting" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Principal Balance" .
+
+ns1:0ff505322ea7b34bb63cd20b5e2e2859e1fe1eef46432bad9f95d78bfaf81762 ns1:definition "A unique reference assigned to a payment instruction in the payment system." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Payment Identifier" .
+
+ns1:138ee360fad7cda6eef52b6f598dfd86cbedffd13683e4846216eb6f25f7a56e ns1:definition "A code identifying the currency in which a monetary amount is denominated." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review true ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Currency Code · Glossary" .
+
+ns1:2356819844e77831235c87c4c954edfda17a78ef0dff0f990b222fc18c89a797 ns1:definition "The event of sending a payment instruction to a payment processor for execution." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Payment Submission" .
+
+ns1:23807ffbfaea41e25acc215089edf0e9b5346400ca41d5bcdb6a05dd67228590 ns1:definition "A recorded approval permitting a specified payment instruction subject to stated conditions." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Payment Authorization" .
+
+ns1:29fe40c705ecbc76eeabf37263a7380e5dc2462e15cd7c83b8d3d95b637d3081 ns1:definition "A unique reference assigned to a payment instruction." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Payment Reference" .
+
+ns1:47d645b8f2182096ed6c4b5d1f32d972c5975b3753e2c832f4b48c0dc77ba4a2 ns1:definition "The date from which the credited or debited amount becomes effective for interest calculation." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Value Date" .
+
+ns1:550af5d1e78e72f2df6513d9ecc0a227955dd784077e4af2c364621e37ca90ea ns1:definition "A code identifying the currency in which a payment amount is denominated." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review true ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Currency Code · Dictionary" .
+
+ns1:6083fdc8a95c5c6f71b92658b3a47f627dbad30dbc63246fb753f642a50d1eb9 ns1:definition "The identifier of each “payment”, declared as its primary key." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "payment_id" .
+
+ns1:6ad884d7f63c68fcd5d7bce12e844d684a0c27269b0adcd213070a0481da6d20 ns1:definition "The final transfer of funds satisfying a payment instruction." ;
+    ns1:domain "Insurance Claims" ;
+    ns1:needs_review true ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Settlement" .
+
+ns1:784821d65a17c524dae1ef30a70e708b5eccc96e2ab96da150d7aea149405bd8 ns1:definition "A unique reference assigned to a loan agreement in the servicing system." ;
+    ns1:domain "Lending" ;
+    ns1:needs_review false ;
+    ns1:standing "CANDIDATE" ;
+    ns1:term "Loan Identifier · Glossary" .
+
+ns1:8343e0c67d5600604492800840a0802d4ccf12590b46d738e10dfa9ab3e0eb41 ns1:object ns1:d8b2ccc115345af06cc40026b14210251f808a94a2d7577a83e61a7380fdaf72 ;
+    ns1:predicate ns1:REFERENCES ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:subject ns1:556419996b5f2ad64bae57dc24394ca084a85f839254c5fd3cfb7a63e32ae982 .
+
+ns1:87cfee91484ab56aef8ab6b71bc7e725a305fa88a274956c89ad8c6cd8d88cea ns1:object ns1:d8b2ccc115345af06cc40026b14210251f808a94a2d7577a83e61a7380fdaf72 ;
+    ns1:predicate ns1:REFERENCES ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:subject ns1:8d72f0cb9f52f87bb116f1bb1c320aa865a8136a114a36d6c6be1f5343050d70 .
+
+ns1:9e2c41568c91eaaa6b310fa6c31a1a655d924a399acb6097f3d85f3213df1f82 ns1:object ns1:89e4d53e5d0c1556ad4288c0c22636e497aae5205cdc9b9e566cdef35c8e2ee4 ;
+    ns1:predicate ns1:EQUIVALENT_TO ;
+    ns1:standing "CANDIDATE" ;
+    ns1:subject ns1:692230da18a9587c72ecf80a458bb6fc2f55fdbd3dff423934429706f68ad2e9 .
+
+ns1:9e4276cad72d6b64e36c6499e42b2614cf0dfa47f378b5918483610bbcf3bd61 ns1:definition "The periodic recognition of interest earned on outstanding principal." ;
+    ns1:domain "Loan Accounting" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Interest Accrual" .
+
+ns1:a0fc7c9806a021832b5e95048b6b4008245cb260d8e9745884f046d1733eb46d ns1:definition "The date on which funds are transferred between the borrower and lender to settle a repayment obligation." ;
+    ns1:domain "Repayment" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Settlement Date" .
+
+ns1:b02575773d146eddb2a8b74aa9845fcd1a5b7b82379a64d31f7d509751ff43af ns1:object ns1:838d3360811f55c8765e4b4c266dffc3104cebdd5245d6efdfa3dd876e69be42 ;
+    ns1:predicate ns1:EQUIVALENT_TO ;
+    ns1:standing "CANDIDATE" ;
+    ns1:subject ns1:673f5c37abad4be535e216c52ba852915ed6b6cb208e4d39d3e65ea8139cd571 .
+
+ns1:b3d179c2e90fac45d69c785903b4d3dd2aa9c3507fbcdc5d8633223a0b73153c ns1:definition "A unique reference assigned to a confirmed settlement record." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Settlement Reference" .
+
+ns1:b65999ebebb9e476f9dc5cbc4e082245ee102e45f741cd227bc9dbae3de6f26e ns1:definition "The status of an obligation when a scheduled payment remains unpaid after its due date." ;
+    ns1:domain "Credit Risk" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Delinquency" .
+
+ns1:ba1138a571dbeb5ca03aa0dace1ce8c8b468eab4a32247777bdd137dbf80af8c ns1:definition "The annual rate used to calculate interest payable on the outstanding principal." ;
+    ns1:domain "Loan" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Interest Rate" .
+
+ns1:c3ce133ec66e941a56f13dc65f2fae381e27772e52209652dc77cdf06609c38b ns1:definition "The date by which a borrower is required to make a scheduled repayment." ;
+    ns1:domain "Lending" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Due Date" .
+
+ns1:ce243f258da22bb07fba0894919a87a8708ab3754d3c8de7f28cdd419f215363 ns1:definition "The outstanding amount of loan principal excluding accrued interest and charges." ;
+    ns1:domain "Loan" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Principal Amount · Dictionary / copy 2" .
+
+ns1:ce2ee0d2a7fc5078fb8c91b22f326ed9cb204e3ef45a59ea47f741403233da40 ns1:definition "A sequence of dates and amounts specifying when the borrower must repay the outstanding loan balance." ;
+    ns1:domain "Lending" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Repayment Schedule" .
+
+ns1:d4b9080194fd2d8cccb1ca4e5a8f2d1f827ff6813282ee53535679960f77c061 ns1:definition "A person or organization that receives loan proceeds and undertakes repayment obligations." ;
+    ns1:domain "Lending" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Borrower" .
+
+ns1:d82d10855e9b9c41fc19987f167ef3106d7d4ae3e1740cf81e355f68b7a9f434 ns1:object ns1:7740e3bd9ccbf9d692c2bb7d2195da56fa8d071205c19c501c8040d6565a289f ;
+    ns1:predicate ns1:EQUIVALENT_TO ;
+    ns1:standing "CANDIDATE" ;
+    ns1:subject ns1:2c10f25f92600d6c066a0c40f023131747fe75379216267f861dc03f9db3414f .
+
+ns1:da0d5d3d798ef37799c2d56017852ef4900fc719b9fc266f86e470c07d95aa07 ns1:definition "A contractual arrangement in which a lender advances funds to a borrower subject to repayment conditions." ;
+    ns1:domain "Lending" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Loan Agreement" .
+
+ns1:dda5e41684a24a7aca811c2d3921f8dabcfd2e3e831b3ecb6661835aa0208453 ns1:definition "The event in which a receiving bank acknowledges receipt of a payment instruction, before transfer is final." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review true ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Payment Settlement · Treasury glossary" .
+
+ns1:e77ca3cd539a77464a4f56d1e322405b12978f1b0d7b5f25fe31eaca93616b09 ns1:definition "A contractual duty requiring the borrower to repay outstanding principal by the specified due date." ;
+    ns1:domain "Lending" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Repayment Obligation" .
+
+ns1:eeb8868ab2d5214437d6e0ca4ef5dd6e0a24cde9cf30db5dc471da0ace818973 ns1:definition "The amount of outstanding principal that a lender could lose if a borrower fails to repay." ;
+    ns1:domain "Credit Risk" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Credit Exposure" .
+
+ns1:f18d129855ca84ec2acc88bb27566e9ac4c6460542f6b1696bd0f44355fc05e6 ns1:definition "The outstanding amount of loan principal including capitalized interest but excluding other charges." ;
+    ns1:domain "Loan" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Principal Amount · Dictionary / copy 1" .
+
+ns1:f5bcab06921d49652daf9fe0e738f7177e50e575422a5af31f46ee1413bcbf98 ns1:definition "The event in which a payment processor performs a specified transfer of funds." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Payment Execution" .
+
+ns1:f8988f56725fc9c83afbd4864486a1298ba430f6effdc9e75299f7b8c731d08c ns1:object ns1:a70e94b393452a6de80255da8ac4549632cdf61d052d2b597aa9d8890fbdd4fc ;
+    ns1:predicate ns1:EQUIVALENT_TO ;
+    ns1:standing "CANDIDATE" ;
+    ns1:subject ns1:585e777d310ff0160476afdbf788814a917bfc765c231da71216c675a1a4f9f9 .
+
+ns1:fe4ad8c58293ab69e58a8e35929d3757bd427114c61c398622115cb332d795fb ns1:definition "The completion of the transfer of funds between the sending and receiving institutions." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review true ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Payment Settlement · Glossary" .
+
+ns1:ffc4888982b579d17149372229bf18980ad595ddf7735847cf51484ed2d6a7d9 ns1:object ns1:c9c05449a8fc5fe3954b531fc4f0556eb6fdde77dd5a4f306560c00b2b2fdd0a ;
+    ns1:predicate ns1:EQUIVALENT_TO ;
+    ns1:standing "CANDIDATE" ;
+    ns1:subject ns1:77ede00c2565b9e324d49b9ee2dfc005d45ba8c1a47d62603b0f96296ee6d3fb .
+
+ns1:1cdd36279d678931dd736fda8ead269b2b72c690048ab120d45aa529cd0a898a ns1:definition "The date on which the outstanding principal becomes due under the loan agreement." ;
+    ns1:domain "Loan" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Maturity Date · Dictionary / copy 1" .
+
+ns1:2c10f25f92600d6c066a0c40f023131747fe75379216267f861dc03f9db3414f ns1:definition "A subsequent transaction reversing a previously executed payment." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review true ;
+    ns1:standing "CANDIDATE" ;
+    ns1:term "Payment Reversal · Treasury glossary" .
+
+ns1:556419996b5f2ad64bae57dc24394ca084a85f839254c5fd3cfb7a63e32ae982 ns1:definition "The “loan” that each “payment” refers to, declared as a foreign key to its “loan_id”." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "payment · loan_id" .
+
+ns1:585e777d310ff0160476afdbf788814a917bfc765c231da71216c675a1a4f9f9 ns1:definition "A unique identifier for the party receiving the loan proceeds." ;
+    ns1:domain "Loan" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Borrower Identifier · Dictionary / copy 1" .
+
+ns1:673f5c37abad4be535e216c52ba852915ed6b6cb208e4d39d3e65ea8139cd571 ns1:definition "The amount of money specified in a payment instruction." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Payments (Dictionary!D8) · Payment Amount" .
+
+ns1:692230da18a9587c72ecf80a458bb6fc2f55fdbd3dff423934429706f68ad2e9 ns1:definition "A request directing a payment processor to transfer funds to a specified recipient." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review true ;
+    ns1:standing "CANDIDATE" ;
+    ns1:term "Payment Instruction · Glossary" .
+
+ns1:7740e3bd9ccbf9d692c2bb7d2195da56fa8d071205c19c501c8040d6565a289f ns1:definition "A subsequent transaction reversing a previously executed payment." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review true ;
+    ns1:standing "CANDIDATE" ;
+    ns1:term "Payment Reversal · Glossary" .
+
+ns1:77ede00c2565b9e324d49b9ee2dfc005d45ba8c1a47d62603b0f96296ee6d3fb ns1:definition "A unique identifier assigned to a loan agreement." ;
+    ns1:domain "Loan" ;
+    ns1:needs_review false ;
+    ns1:standing "CANDIDATE" ;
+    ns1:term "Loan Identifier · Dictionary / copy 2" .
+
+ns1:838d3360811f55c8765e4b4c266dffc3104cebdd5245d6efdfa3dd876e69be42 ns1:definition "The amount of money specified in a payment instruction." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Payments (Dictionary!D7) · Payment Amount" .
+
+ns1:89e4d53e5d0c1556ad4288c0c22636e497aae5205cdc9b9e566cdef35c8e2ee4 ns1:definition "A request directing a payment processor to transfer funds to a specified recipient." ;
+    ns1:domain "Payments" ;
+    ns1:needs_review true ;
+    ns1:standing "CANDIDATE" ;
+    ns1:term "Payment Instruction · Treasury glossary" .
+
+ns1:8d72f0cb9f52f87bb116f1bb1c320aa865a8136a114a36d6c6be1f5343050d70 ns1:definition "The “loan” that each “repayment” refers to, declared as a foreign key to its “loan_id”." ;
+    ns1:domain "Repayment" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "repayment · loan_id" .
+
+ns1:a70e94b393452a6de80255da8ac4549632cdf61d052d2b597aa9d8890fbdd4fc ns1:definition "A unique identifier for the party receiving the loan proceeds." ;
+    ns1:domain "Loan" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Borrower Identifier · Dictionary / copy 2" .
+
+ns1:c5fb921075dd124d579a7ec6abf899859aa406bd0ac98a288ef3708784d4f8ef ns1:definition "The date on which the outstanding principal becomes due under the loan agreement." ;
+    ns1:domain "Loan" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "Maturity Date · Dictionary / copy 2" .
+
+ns1:c9c05449a8fc5fe3954b531fc4f0556eb6fdde77dd5a4f306560c00b2b2fdd0a ns1:definition "A unique identifier assigned to a loan agreement." ;
+    ns1:domain "Loan" ;
+    ns1:needs_review false ;
+    ns1:standing "CANDIDATE" ;
+    ns1:term "Loan Identifier · Dictionary / copy 1" .
+
+ns1:d8b2ccc115345af06cc40026b14210251f808a94a2d7577a83e61a7380fdaf72 ns1:definition "The identifier of each “loan”, declared as its primary key." ;
+    ns1:domain "Loan" ;
+    ns1:needs_review false ;
+    ns1:standing "ESTABLISHED" ;
+    ns1:term "loan · loan_id" .
+

@@ -1,0 +1,85 @@
+[
+  {
+    "concept_id": "structural-concept:dda5e41684a24a7aca811c2d3921f8dabcfd2e3e831b3ecb6661835aa0208453",
+    "reason": "NO_QUALIFIED_EVIDENCE, UNRESOLVED_IDENTITY_COLLISION, OPEN_WORLD_RELATIONSHIP_QUESTION",
+    "resolution": "What evidence establishes the class of this ConceptSense?",
+    "evidence_ids": [
+      "source-locator:8754481fa081561167cf41cf6945cc3137c77546f2997fae5b57ecfbca113c58",
+      "source-locator:aae99cd440e36f78d8b2e60d8758cfd1dcff7ecc32f2c537f5eb62abb0cf99e6"
+    ]
+  },
+  {
+    "concept_id": "structural-concept:fe4ad8c58293ab69e58a8e35929d3757bd427114c61c398622115cb332d795fb",
+    "reason": "NO_QUALIFIED_EVIDENCE, UNRESOLVED_IDENTITY_COLLISION, OPEN_WORLD_RELATIONSHIP_QUESTION",
+    "resolution": "What evidence establishes the class of this ConceptSense?",
+    "evidence_ids": [
+      "source-locator:6e980a0bb59a7635c15b3bf78dcf992db804c41e99009ed683b2a37c3a1deea5",
+      "source-locator:b0f79fde508baf776fed6ed0f2ca75cd6d12fe4088eb135b52a0168a2ad8e4af"
+    ]
+  },
+  {
+    "concept_id": "structural-concept:692230da18a9587c72ecf80a458bb6fc2f55fdbd3dff423934429706f68ad2e9",
+    "reason": "PEER_IDENTICAL_DEFINITION, NO_QUALIFIED_EVIDENCE, UNRESOLVED_IDENTITY_COLLISION, EXPLICIT_HUMAN_REVIEW_REQUIRED, ACTIVE_RESOLUTION_AMBIGUOUS, OPEN_WORLD_RELATIONSHIP_QUESTION",
+    "resolution": "What evidence establishes the class of this ConceptSense?",
+    "evidence_ids": [
+      "source-locator:f39636b80d88ffd8de62ce5872ecb13c325a38d2727b1b2c235f7bfea631e8a9",
+      "source-locator:e7bd97698c06df574e8d22c3c8b76232ba5f9317a39398b07781fe98168cee10"
+    ]
+  },
+  {
+    "concept_id": "structural-concept:6ad884d7f63c68fcd5d7bce12e844d684a0c27269b0adcd213070a0481da6d20",
+    "reason": "COMPETING_SOURCE_DEFINITIONS, NO_QUALIFIED_EVIDENCE, ACTIVE_RESOLUTION_CONFLICTED_EVIDENCE, OPEN_WORLD_RELATIONSHIP_QUESTION",
+    "resolution": "What evidence establishes the definition of this ConceptSense?",
+    "evidence_ids": [
+      "source-locator:3a3f7b9d3a47a6713bb095c391e9c3c73d65c3a8ee56d0ffb6d02330a5bd032e",
+      "source-locator:ad39bcda422adf989c7774d8d8ae57a0233fafdfe07c75b63ea5618f21fdce02",
+      "source-locator:46e7d28079c9c3c2e05712d6021bd0b6c55c34990a34dd71b43dbe2a42bbcad5",
+      "source-locator:1e35d054681d3a4a545eb22799e111fee6ede6f38ef5c1fb870470a9b55e6516"
+    ]
+  },
+  {
+    "concept_id": "structural-concept:89e4d53e5d0c1556ad4288c0c22636e497aae5205cdc9b9e566cdef35c8e2ee4",
+    "reason": "PEER_IDENTICAL_DEFINITION, NO_QUALIFIED_EVIDENCE, UNRESOLVED_IDENTITY_COLLISION, EXPLICIT_HUMAN_REVIEW_REQUIRED, ACTIVE_RESOLUTION_AMBIGUOUS, OPEN_WORLD_RELATIONSHIP_QUESTION",
+    "resolution": "What evidence establishes the class of this ConceptSense?",
+    "evidence_ids": [
+      "source-locator:2973f6261df0e1bc25cb63dd78f47c5be2a3bc46aed5a324d31981a15e8f5120",
+      "source-locator:c02e33e7a7b569e239d1e29c9cf0cdda646dc0872d25e929e17f6de0c2f53f83"
+    ]
+  },
+  {
+    "concept_id": "structural-concept:7740e3bd9ccbf9d692c2bb7d2195da56fa8d071205c19c501c8040d6565a289f",
+    "reason": "PEER_IDENTICAL_DEFINITION, NO_QUALIFIED_EVIDENCE, UNRESOLVED_IDENTITY_COLLISION, EXPLICIT_HUMAN_REVIEW_REQUIRED, ACTIVE_RESOLUTION_AMBIGUOUS, OPEN_WORLD_RELATIONSHIP_QUESTION",
+    "resolution": "What evidence establishes the class of this ConceptSense?",
+    "evidence_ids": [
+      "source-locator:7f58964b0e24fb590700ef7edfbdff1ebed501b3637fc1308f8add8b990cdcfc",
+      "source-locator:14eec6995c63c4a2100328ef56f5c2e092aca889b494187c5e11cdd7bf94b1ff"
+    ]
+  },
+  {
+    "concept_id": "structural-concept:2c10f25f92600d6c066a0c40f023131747fe75379216267f861dc03f9db3414f",
+    "reason": "PEER_IDENTICAL_DEFINITION, NO_QUALIFIED_EVIDENCE, UNRESOLVED_IDENTITY_COLLISION, EXPLICIT_HUMAN_REVIEW_REQUIRED, ACTIVE_RESOLUTION_AMBIGUOUS, OPEN_WORLD_RELATIONSHIP_QUESTION",
+    "resolution": "What evidence establishes the class of this ConceptSense?",
+    "evidence_ids": [
+      "source-locator:29f68db9823b36fdbedf529c79564836fe03c45ac5cf18516307054bce77fc2b",
+      "source-locator:8fcab4b793ea70147cb8d0ec6b31c8fa7e3ef7cf7f435baa9a9ab5f870db4222"
+    ]
+  },
+  {
+    "concept_id": "structural-concept:138ee360fad7cda6eef52b6f598dfd86cbedffd13683e4846216eb6f25f7a56e",
+    "reason": "NO_QUALIFIED_EVIDENCE, UNRESOLVED_IDENTITY_COLLISION, OPEN_WORLD_RELATIONSHIP_QUESTION",
+    "resolution": "What evidence establishes the class of this ConceptSense?",
+    "evidence_ids": [
+      "source-locator:374b21a246c7848addbaf4820db957cd2a48f825f6b772af3387cb73f3ff8d11",
+      "source-locator:49d3bd79ebd0e63bd4e5f52077e58ed58e059dd8424429fcc30e0dc802ce935f"
+    ]
+  },
+  {
+    "concept_id": "structural-concept:550af5d1e78e72f2df6513d9ecc0a227955dd784077e4af2c364621e37ca90ea",
+    "reason": "UNRESOLVED_IDENTITY_COLLISION, OPEN_WORLD_RELATIONSHIP_QUESTION",
+    "resolution": "What evidence establishes the relationship of this ConceptSense?",
+    "evidence_ids": [
+      "source-locator:f2f3c45b11dffa6aa6ad6396677bab1856ff7cf409cf63b54adb45bd52c1eed0",
+      "source-locator:4edfd14ec71cbf178e86796a5a3ae6563bcd93f3201d8335183ef33884d49406"
+    ]
+  }
+]

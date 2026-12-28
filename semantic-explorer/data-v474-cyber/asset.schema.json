@@ -1,0 +1,1 @@
+{"title":"Managed Asset","type":"object","properties":{"asset_id":{"type":"string","description":"A unique identifier for a managed computing resource."},"owner":{"type":"string","description":"The team accountable for a managed asset."}}}

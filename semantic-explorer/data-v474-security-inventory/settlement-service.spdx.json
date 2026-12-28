@@ -1,0 +1,47 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "settlement-service",
+  "documentNamespace": "https://example.org/spdx/settlement-service-1.8.0",
+  "creationInfo": {
+    "created": "2026-11-30T10:00:00Z",
+    "creators": [
+      "Tool: example-sbom-tool-1.0"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-settlement",
+      "name": "Settlement Service",
+      "versionInfo": "1.8.0",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LicenseRef-Proprietary",
+      "description": "The service that records confirmed transfers between institutions."
+    },
+    {
+      "SPDXID": "SPDXRef-Package-examplecrypto",
+      "name": "examplecrypto",
+      "versionInfo": "3.0.9",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "Apache-2.0",
+      "description": "The cryptographic library that implements signing and encryption."
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-settlement"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-settlement",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-Package-examplecrypto"
+    }
+  ]
+}

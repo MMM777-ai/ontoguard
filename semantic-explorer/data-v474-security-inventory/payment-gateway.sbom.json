@@ -1,0 +1,56 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:3f1c9a52-7b0e-4c55-9d5a-2f6e0b7c1a02",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-30T09:05:00Z",
+    "component": {
+      "type": "application",
+      "bom-ref": "app-payment-gateway",
+      "name": "Payment Gateway",
+      "version": "4.2.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/examplecrypto@3.1.4",
+      "name": "examplecrypto",
+      "version": "3.1.4",
+      "purl": "pkg:generic/examplecrypto@3.1.4",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "description": "The cryptographic library that implements signing and encryption for the payment gateway."
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:generic/examplequeue@2.0.1",
+      "name": "examplequeue",
+      "version": "2.0.1",
+      "purl": "pkg:generic/examplequeue@2.0.1",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "description": "The message queue client that delivers payment instructions to the settlement service."
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "app-payment-gateway",
+      "dependsOn": [
+        "pkg:generic/examplecrypto@3.1.4",
+        "pkg:generic/examplequeue@2.0.1"
+      ]
+    }
+  ]
+}

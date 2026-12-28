@@ -1,0 +1,5 @@
+Term,Definition,Domain
+Privileged Account,An account with elevated administrative permissions.,Identity Management
+Service Account,An account assigned to an application for automated operations.,Identity Management
+Asset Identifier,A unique identifier for a managed computing resource.,Asset Management
+Access Review,A periodic assessment of assigned access rights.,Identity Management

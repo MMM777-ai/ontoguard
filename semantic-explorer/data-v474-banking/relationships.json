@@ -1,0 +1,102 @@
+[
+  {
+    "id": "relationship:07441102d1735ba8cb61b20a8b8195654b2f42c0f38d83955aed4f734263a650",
+    "type": "EQUIVALENT_TO",
+    "standing": "CANDIDATE",
+    "evidence_ids": [
+      "source-locator:0c5cfbeacd43b1653a9b64402cc8f123b8205cb2b2cbef0efd24027e40436054",
+      "source-locator:6be563f6e8af3f6089503db509895a6666f1471603f9964d7526f34e4e76d804",
+      "source-locator:cb9d759edd47679513f7a7c498127dc21a23defc2175831997f73c70115ce707",
+      "source-locator:facaa872c909262ab112f9431d26575c53a1033838eb63c8bee6fc45a61f83a8"
+    ],
+    "from": "structural-concept:1cdd36279d678931dd736fda8ead269b2b72c690048ab120d45aa529cd0a898a",
+    "to": "structural-concept:c5fb921075dd124d579a7ec6abf899859aa406bd0ac98a288ef3708784d4f8ef"
+  },
+  {
+    "id": "relationship:8343e0c67d5600604492800840a0802d4ccf12590b46d738e10dfa9ab3e0eb41",
+    "type": "REFERENCES",
+    "standing": "ESTABLISHED",
+    "evidence_ids": [
+      "sql-2",
+      "sql-1"
+    ],
+    "from": "structural-concept:556419996b5f2ad64bae57dc24394ca084a85f839254c5fd3cfb7a63e32ae982",
+    "to": "structural-concept:d8b2ccc115345af06cc40026b14210251f808a94a2d7577a83e61a7380fdaf72"
+  },
+  {
+    "id": "relationship:87cfee91484ab56aef8ab6b71bc7e725a305fa88a274956c89ad8c6cd8d88cea",
+    "type": "REFERENCES",
+    "standing": "ESTABLISHED",
+    "evidence_ids": [
+      "sql-3",
+      "sql-1"
+    ],
+    "from": "structural-concept:8d72f0cb9f52f87bb116f1bb1c320aa865a8136a114a36d6c6be1f5343050d70",
+    "to": "structural-concept:d8b2ccc115345af06cc40026b14210251f808a94a2d7577a83e61a7380fdaf72"
+  },
+  {
+    "id": "relationship:9e2c41568c91eaaa6b310fa6c31a1a655d924a399acb6097f3d85f3213df1f82",
+    "type": "EQUIVALENT_TO",
+    "standing": "CANDIDATE",
+    "evidence_ids": [
+      "source-locator:f39636b80d88ffd8de62ce5872ecb13c325a38d2727b1b2c235f7bfea631e8a9",
+      "source-locator:e7bd97698c06df574e8d22c3c8b76232ba5f9317a39398b07781fe98168cee10",
+      "source-locator:2973f6261df0e1bc25cb63dd78f47c5be2a3bc46aed5a324d31981a15e8f5120",
+      "source-locator:c02e33e7a7b569e239d1e29c9cf0cdda646dc0872d25e929e17f6de0c2f53f83"
+    ],
+    "from": "structural-concept:692230da18a9587c72ecf80a458bb6fc2f55fdbd3dff423934429706f68ad2e9",
+    "to": "structural-concept:89e4d53e5d0c1556ad4288c0c22636e497aae5205cdc9b9e566cdef35c8e2ee4"
+  },
+  {
+    "id": "relationship:b02575773d146eddb2a8b74aa9845fcd1a5b7b82379a64d31f7d509751ff43af",
+    "type": "EQUIVALENT_TO",
+    "standing": "CANDIDATE",
+    "evidence_ids": [
+      "source-locator:d03e0c88a446ea78368b0477304ca63de9d2fa110ff3249a1a226aa362b2dbda",
+      "source-locator:eeb68db0acb8e7318fea9bdf100fd37072a19e4e93ceafc4cf0132101a5c4f06",
+      "source-locator:631a779105058d7e41297dfc588c132199088007509b66de1e5e9ff538c06988",
+      "source-locator:c72c192919f6e3d0c1dd4165a606077919f7d98fcc98280dcb2bc2293d8ddfc6"
+    ],
+    "from": "structural-concept:673f5c37abad4be535e216c52ba852915ed6b6cb208e4d39d3e65ea8139cd571",
+    "to": "structural-concept:838d3360811f55c8765e4b4c266dffc3104cebdd5245d6efdfa3dd876e69be42"
+  },
+  {
+    "id": "relationship:d82d10855e9b9c41fc19987f167ef3106d7d4ae3e1740cf81e355f68b7a9f434",
+    "type": "EQUIVALENT_TO",
+    "standing": "CANDIDATE",
+    "evidence_ids": [
+      "source-locator:29f68db9823b36fdbedf529c79564836fe03c45ac5cf18516307054bce77fc2b",
+      "source-locator:8fcab4b793ea70147cb8d0ec6b31c8fa7e3ef7cf7f435baa9a9ab5f870db4222",
+      "source-locator:7f58964b0e24fb590700ef7edfbdff1ebed501b3637fc1308f8add8b990cdcfc",
+      "source-locator:14eec6995c63c4a2100328ef56f5c2e092aca889b494187c5e11cdd7bf94b1ff"
+    ],
+    "from": "structural-concept:2c10f25f92600d6c066a0c40f023131747fe75379216267f861dc03f9db3414f",
+    "to": "structural-concept:7740e3bd9ccbf9d692c2bb7d2195da56fa8d071205c19c501c8040d6565a289f"
+  },
+  {
+    "id": "relationship:f8988f56725fc9c83afbd4864486a1298ba430f6effdc9e75299f7b8c731d08c",
+    "type": "EQUIVALENT_TO",
+    "standing": "CANDIDATE",
+    "evidence_ids": [
+      "source-locator:2630889eeab78a02d376c95d40ce107a08b0579be526f5dd7b33bb006da3ed26",
+      "source-locator:2eff8980639a2d5df80622414ce688937124fda6ac47eb60e9f173bab2bde123",
+      "source-locator:f5761a22f3a21595789b275c889f925e668159ae19f2b143b98b8048ed406fed",
+      "source-locator:4d5b380b62c3a8afb818c4c534d1316978c25365d694b5b1c727e7cf9b5924fa"
+    ],
+    "from": "structural-concept:585e777d310ff0160476afdbf788814a917bfc765c231da71216c675a1a4f9f9",
+    "to": "structural-concept:a70e94b393452a6de80255da8ac4549632cdf61d052d2b597aa9d8890fbdd4fc"
+  },
+  {
+    "id": "relationship:ffc4888982b579d17149372229bf18980ad595ddf7735847cf51484ed2d6a7d9",
+    "type": "EQUIVALENT_TO",
+    "standing": "CANDIDATE",
+    "evidence_ids": [
+      "source-locator:5d7b47028caf9bf0b4878fb547d7f03b4ba63d63bb8e810450046bc7708abc47",
+      "source-locator:5013d9ef55512d940ab494397e17e59b54fb7d828c77055555a7278ec7c7fef0",
+      "source-locator:41788878823ac4cbb55446d5e43f45b385b25cc848e301e4aa723245bbcb1fd5",
+      "source-locator:27f33e8f4b915ab5c38678cf106ab5b8cc40939f7b029992db05dd5e4f802e2a"
+    ],
+    "from": "structural-concept:77ede00c2565b9e324d49b9ee2dfc005d45ba8c1a47d62603b0f96296ee6d3fb",
+    "to": "structural-concept:c9c05449a8fc5fe3954b531fc4f0556eb6fdde77dd5a4f306560c00b2b2fdd0a"
+  }
+]

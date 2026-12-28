@@ -1,0 +1,4 @@
+CREATE TABLE inventory.application (application_id BIGINT PRIMARY KEY, application_name VARCHAR(80), owner_team VARCHAR(60), release_version VARCHAR(20));
+CREATE TABLE inventory.crypto_asset (crypto_asset_id BIGINT PRIMARY KEY, application_id BIGINT REFERENCES inventory.application(application_id), algorithm_name VARCHAR(60), parameter_set VARCHAR(20), certificate_expiry DATE);
+CREATE TABLE inventory.component (component_id BIGINT PRIMARY KEY, application_id BIGINT REFERENCES inventory.application(application_id), package_name VARCHAR(80), package_version VARCHAR(20), declared_license VARCHAR(40));
+CREATE TABLE inventory.scan_result (scan_result_id BIGINT PRIMARY KEY, application_id BIGINT REFERENCES inventory.application(application_id), rule_id VARCHAR(40), declared_level VARCHAR(20), reviewed_by VARCHAR(60));

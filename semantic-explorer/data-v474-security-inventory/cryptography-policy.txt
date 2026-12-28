@@ -1,0 +1,9 @@
+Cryptography Policy
+
+Digital Signature means a cryptographic value that lets a recipient verify who signed a payment instruction.
+
+The application owner must record every cryptographic algorithm used to sign payment instructions.
+
+The application owner must submit a migration plan before 31 December 2027 if a payment application uses RSA-2048 for signing, unless the security architect has approved a written exception.
+
+A scanner finding does not establish that an application has been compromised.

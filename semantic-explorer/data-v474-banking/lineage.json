@@ -1,0 +1,1620 @@
+[
+  {
+    "id": "source-locator:f88ccbca328a35b84f48a34bf4ab817055bdadceb559d48cd357748397146288",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A19",
+    "excerpt": "Payment Identifier",
+    "location": {
+      "cell": "A19",
+      "cell_address": "A19",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 19,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:28badfa98040d4586b3e96d3c253d23c86030cd0a1ede5886d639fd1ca119910",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B19",
+    "excerpt": "A unique reference assigned to a payment instruction in the payment system.",
+    "location": {
+      "cell": "B19",
+      "cell_address": "B19",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 19,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:bc12ea9034b86df02bba81168471c80a336503c9218dc7be1dd45641a225126b",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A21",
+    "excerpt": "Delinquency",
+    "location": {
+      "cell": "A21",
+      "cell_address": "A21",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 21,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:2a39171460c9614d20760cf3415b374876441f1bc84bc516ea0d22891739cc4b",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B21",
+    "excerpt": "The status of an obligation when a scheduled payment remains unpaid after its due date.",
+    "location": {
+      "cell": "B21",
+      "cell_address": "B21",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 21,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:8754481fa081561167cf41cf6945cc3137c77546f2997fae5b57ecfbca113c58",
+    "source_id": "source-instance:semantic:53ddce4dc0715738ffa3654a25cc09da85dd663bcc58c52f8e8ed5cf538b6287",
+    "locator": "Treasury glossary!A3",
+    "excerpt": "Payment Settlement",
+    "location": {
+      "cell": "A3",
+      "cell_address": "A3",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 3,
+      "sheet": "Treasury glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:aae99cd440e36f78d8b2e60d8758cfd1dcff7ecc32f2c537f5eb62abb0cf99e6",
+    "source_id": "source-instance:semantic:53ddce4dc0715738ffa3654a25cc09da85dd663bcc58c52f8e8ed5cf538b6287",
+    "locator": "Treasury glossary!B3",
+    "excerpt": "The event in which a receiving bank acknowledges receipt of a payment instruction, before transfer is final.",
+    "location": {
+      "cell": "B3",
+      "cell_address": "B3",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 3,
+      "sheet": "Treasury glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:6e980a0bb59a7635c15b3bf78dcf992db804c41e99009ed683b2a37c3a1deea5",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A15",
+    "excerpt": "Payment Settlement",
+    "location": {
+      "cell": "A15",
+      "cell_address": "A15",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 15,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:b0f79fde508baf776fed6ed0f2ca75cd6d12fe4088eb135b52a0168a2ad8e4af",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B15",
+    "excerpt": "The completion of the transfer of funds between the sending and receiving institutions.",
+    "location": {
+      "cell": "B15",
+      "cell_address": "B15",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 15,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:df6a3be987e56a28663dc787c5023f93e6bbef551935fdea525b205dc069729d",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A3",
+    "excerpt": "Repayment Obligation",
+    "location": {
+      "cell": "A3",
+      "cell_address": "A3",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 3,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:58745345677ed78dc2d271beea4ebaae3a1cd16a3dcc7e75f35edfefcca6e433",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B3",
+    "excerpt": "A contractual duty requiring the borrower to repay outstanding principal by the specified due date.",
+    "location": {
+      "cell": "B3",
+      "cell_address": "B3",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 3,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:2a2fc6d414b71ea4ecb563e9acfaafc920d5a2cfdc8ddc589f3fd3ab5c54681e",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A14",
+    "excerpt": "Payment Execution",
+    "location": {
+      "cell": "A14",
+      "cell_address": "A14",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 14,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:6a5dbfcb79c38228f9a36ca6a6c23b46a764c2cd92fb2949b207ce1111a1e1cf",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B14",
+    "excerpt": "The event in which a payment processor performs a specified transfer of funds.",
+    "location": {
+      "cell": "B14",
+      "cell_address": "B14",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 14,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:f39636b80d88ffd8de62ce5872ecb13c325a38d2727b1b2c235f7bfea631e8a9",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A11",
+    "excerpt": "Payment Instruction",
+    "location": {
+      "cell": "A11",
+      "cell_address": "A11",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 11,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:e7bd97698c06df574e8d22c3c8b76232ba5f9317a39398b07781fe98168cee10",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B11",
+    "excerpt": "A request directing a payment processor to transfer funds to a specified recipient.",
+    "location": {
+      "cell": "B11",
+      "cell_address": "B11",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 11,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:6f7f4e90d39a9cd98e3531b68df25a8bc410dc54c74ff77d914eca85806a1cec",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A13",
+    "excerpt": "Payment Submission",
+    "location": {
+      "cell": "A13",
+      "cell_address": "A13",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 13,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:d170c7187231d1cb1ef018a6a24b56e73738bb26d74e6392205b7d4c004fbf98",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B13",
+    "excerpt": "The event of sending a payment instruction to a payment processor for execution.",
+    "location": {
+      "cell": "B13",
+      "cell_address": "B13",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 13,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:20a01498d10b2949afadc1691c35c76327d36d98da56c54d3d1f986c1340d46b",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A10",
+    "excerpt": "Interest Accrual",
+    "location": {
+      "cell": "A10",
+      "cell_address": "A10",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 10,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:a2c93fa949c2f19ee79614526cbb3a9a75b35060f55c9dc845eda92d06552847",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B10",
+    "excerpt": "The periodic recognition of interest earned on outstanding principal.",
+    "location": {
+      "cell": "B10",
+      "cell_address": "B10",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 10,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:46e7d28079c9c3c2e05712d6021bd0b6c55c34990a34dd71b43dbe2a42bbcad5",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B23",
+    "excerpt": "The resolution of a disputed insurance claim by an agreed amount.",
+    "location": {
+      "cell": "B23",
+      "cell_address": "B23",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 23,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:ad39bcda422adf989c7774d8d8ae57a0233fafdfe07c75b63ea5618f21fdce02",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A23",
+    "excerpt": "Settlement",
+    "location": {
+      "cell": "A23",
+      "cell_address": "A23",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 23,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:3a3f7b9d3a47a6713bb095c391e9c3c73d65c3a8ee56d0ffb6d02330a5bd032e",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A22",
+    "excerpt": "Settlement",
+    "location": {
+      "cell": "A22",
+      "cell_address": "A22",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 22,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:1e35d054681d3a4a545eb22799e111fee6ede6f38ef5c1fb870470a9b55e6516",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B22",
+    "excerpt": "The final transfer of funds satisfying a payment instruction.",
+    "location": {
+      "cell": "B22",
+      "cell_address": "B22",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 22,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:09809d5a903f55f5a4a460af59ddbb4aa7d38498617a37fe425c786fdc65bb26",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A17",
+    "excerpt": "Due Date",
+    "location": {
+      "cell": "A17",
+      "cell_address": "A17",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 17,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:5d3bc8fb9011f40b464e045d6b5d27ab2a84c46e7ff2e27f23097b6b1b810ff7",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B17",
+    "excerpt": "The date by which a borrower is required to make a scheduled repayment.",
+    "location": {
+      "cell": "B17",
+      "cell_address": "B17",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 17,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:2b6981f0d7052548a16851584cc01d0ecf468b23711df24d0493f641934d1c4c",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A4",
+    "excerpt": "Repayment Schedule",
+    "location": {
+      "cell": "A4",
+      "cell_address": "A4",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 4,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:d6357a4969cd252bc6ce9eeab8fbd303f21a94500da9a85ebd6afb6c60f9a3fb",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B4",
+    "excerpt": "A sequence of dates and amounts specifying when the borrower must repay the outstanding loan balance.",
+    "location": {
+      "cell": "B4",
+      "cell_address": "B4",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 4,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:dceebe9e4d9bacdaaa466d8ba3416cc4f9e9cb1910bcb44ff6840e165b73d4cd",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A9",
+    "excerpt": "Principal Balance",
+    "location": {
+      "cell": "A9",
+      "cell_address": "A9",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 9,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:4a6cfd64bc0fe476b4cc4223222a539e900e5d818f6ac2c381c781c543f9e58d",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B9",
+    "excerpt": "The outstanding amount of borrowed principal excluding accrued interest.",
+    "location": {
+      "cell": "B9",
+      "cell_address": "B9",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 9,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:a3418988fe7334257b6084b1c736e17057a6931d9af809a97723ccc336061cd0",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A5",
+    "excerpt": "Settlement Date",
+    "location": {
+      "cell": "A5",
+      "cell_address": "A5",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 5,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:108063e14faaba71f8d96e07445216de458e1895ff1a1b09ba7ecf89f2cfbf00",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B5",
+    "excerpt": "The date on which funds are transferred between the borrower and lender to settle a repayment obligation.",
+    "location": {
+      "cell": "B5",
+      "cell_address": "B5",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 5,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:2973f6261df0e1bc25cb63dd78f47c5be2a3bc46aed5a324d31981a15e8f5120",
+    "source_id": "source-instance:semantic:53ddce4dc0715738ffa3654a25cc09da85dd663bcc58c52f8e8ed5cf538b6287",
+    "locator": "Treasury glossary!A2",
+    "excerpt": "Payment Instruction",
+    "location": {
+      "cell": "A2",
+      "cell_address": "A2",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 2,
+      "sheet": "Treasury glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:c02e33e7a7b569e239d1e29c9cf0cdda646dc0872d25e929e17f6de0c2f53f83",
+    "source_id": "source-instance:semantic:53ddce4dc0715738ffa3654a25cc09da85dd663bcc58c52f8e8ed5cf538b6287",
+    "locator": "Treasury glossary!B2",
+    "excerpt": "A request directing a payment processor to transfer funds to a specified recipient.",
+    "location": {
+      "cell": "B2",
+      "cell_address": "B2",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 2,
+      "sheet": "Treasury glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:2079d39bcb19e7e33dc4ecf2bc62677031300cda9bbc48abcc8f4aa32c7cee78",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A6",
+    "excerpt": "Credit Exposure",
+    "location": {
+      "cell": "A6",
+      "cell_address": "A6",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 6,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:f12ded3a805c15e001af51b4ee045b17bf32df839030d7f3a1ac054ce9707edc",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B6",
+    "excerpt": "The amount of outstanding principal that a lender could lose if a borrower fails to repay.",
+    "location": {
+      "cell": "B6",
+      "cell_address": "B6",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 6,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:9d554cf1e1bcd3122c3b6bdfb4d244bbdf81d033a0d7168cb9f291f37bd3696f",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A18",
+    "excerpt": "Loan Identifier",
+    "location": {
+      "cell": "A18",
+      "cell_address": "A18",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 18,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:3598dd58ba29c9bb881bb0d781f8eee4d9376b472da7fd9450feb41cf900b296",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B18",
+    "excerpt": "A unique reference assigned to a loan agreement in the servicing system.",
+    "location": {
+      "cell": "B18",
+      "cell_address": "B18",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 18,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:7f58964b0e24fb590700ef7edfbdff1ebed501b3637fc1308f8add8b990cdcfc",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A16",
+    "excerpt": "Payment Reversal",
+    "location": {
+      "cell": "A16",
+      "cell_address": "A16",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 16,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:14eec6995c63c4a2100328ef56f5c2e092aca889b494187c5e11cdd7bf94b1ff",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B16",
+    "excerpt": "A subsequent transaction reversing a previously executed payment.",
+    "location": {
+      "cell": "B16",
+      "cell_address": "B16",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 16,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:29f68db9823b36fdbedf529c79564836fe03c45ac5cf18516307054bce77fc2b",
+    "source_id": "source-instance:semantic:53ddce4dc0715738ffa3654a25cc09da85dd663bcc58c52f8e8ed5cf538b6287",
+    "locator": "Treasury glossary!A5",
+    "excerpt": "Payment Reversal",
+    "location": {
+      "cell": "A5",
+      "cell_address": "A5",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 5,
+      "sheet": "Treasury glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:8fcab4b793ea70147cb8d0ec6b31c8fa7e3ef7cf7f435baa9a9ab5f870db4222",
+    "source_id": "source-instance:semantic:53ddce4dc0715738ffa3654a25cc09da85dd663bcc58c52f8e8ed5cf538b6287",
+    "locator": "Treasury glossary!B5",
+    "excerpt": "A subsequent transaction reversing a previously executed payment.",
+    "location": {
+      "cell": "B5",
+      "cell_address": "B5",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 5,
+      "sheet": "Treasury glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:a3d6a684253d26e09ce69b2d8b0f3e452b77102959f364e92e8d47c9e6c0109b",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A7",
+    "excerpt": "Borrower",
+    "location": {
+      "cell": "A7",
+      "cell_address": "A7",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 7,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:7692015a37c63ba9061b79757e541672d21f591daa75bcfef4226e6950025999",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B7",
+    "excerpt": "A person or organization that receives loan proceeds and undertakes repayment obligations.",
+    "location": {
+      "cell": "B7",
+      "cell_address": "B7",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 7,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:374b21a246c7848addbaf4820db957cd2a48f825f6b772af3387cb73f3ff8d11",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A20",
+    "excerpt": "Currency Code",
+    "location": {
+      "cell": "A20",
+      "cell_address": "A20",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 20,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:49d3bd79ebd0e63bd4e5f52077e58ed58e059dd8424429fcc30e0dc802ce935f",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B20",
+    "excerpt": "A code identifying the currency in which a monetary amount is denominated.",
+    "location": {
+      "cell": "B20",
+      "cell_address": "B20",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 20,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:eadad14a7a555bf0b8330e4d219877a29a267ba8a219ce7e06416ea6f08b54d4",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A8",
+    "excerpt": "Lender",
+    "location": {
+      "cell": "A8",
+      "cell_address": "A8",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 8,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:ba1d857240691c8baa320b7af76a4fe1ad5daa069d56e59ad48105bdb47a4fa3",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B8",
+    "excerpt": "An organization that advances funds under a loan agreement.",
+    "location": {
+      "cell": "B8",
+      "cell_address": "B8",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 8,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:a9823a878362faf51a7183cfd52641b70c77aa37a6dbca931eed9131f35df3b0",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A2",
+    "excerpt": "Loan Agreement",
+    "location": {
+      "cell": "A2",
+      "cell_address": "A2",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 2,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:bd5ebbf8fce1e1346a7347967c0c34761d951f3717f4f2c32e170f707188a4e3",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B2",
+    "excerpt": "A contractual arrangement in which a lender advances funds to a borrower subject to repayment conditions.",
+    "location": {
+      "cell": "B2",
+      "cell_address": "B2",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 2,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:cc383919b1acdb538dab7f11ffabbc298c908dca3bf81240be912545bfffddb4",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!A12",
+    "excerpt": "Payment Authorization",
+    "location": {
+      "cell": "A12",
+      "cell_address": "A12",
+      "column": "Term",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 12,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:edde3a6fd57324137c1db32f6853507d759a18b1c10f77f142a6a96241b81b19",
+    "source_id": "source-instance:semantic:b27d98084ea64516079a8633675995764e1aadf5454759bde7e81ff6a2222cbc",
+    "locator": "Glossary!B12",
+    "excerpt": "A recorded approval permitting a specified payment instruction subject to stated conditions.",
+    "location": {
+      "cell": "B12",
+      "cell_address": "B12",
+      "column": "Definition",
+      "column_index": 1,
+      "column_letter": "B",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 1,
+      "row": 12,
+      "sheet": "Glossary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:2630889eeab78a02d376c95d40ce107a08b0579be526f5dd7b33bb006da3ed26",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!A4",
+    "excerpt": "Borrower Identifier",
+    "location": {
+      "cell": "A4",
+      "cell_address": "A4",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 4,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:2eff8980639a2d5df80622414ce688937124fda6ac47eb60e9f173bab2bde123",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!D4",
+    "excerpt": "A unique identifier for the party receiving the loan proceeds.",
+    "location": {
+      "cell": "D4",
+      "cell_address": "D4",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 4,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:486bbe518de727ec62785941747ac31340b3977446bb85bc3c966810e3720f8a",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!A2",
+    "excerpt": "Principal Amount",
+    "location": {
+      "cell": "A2",
+      "cell_address": "A2",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 2,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:83f183c40bc9b765a32e3fc990d36e9fd376d90ccd94caffd98079d34b1584c2",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!D2",
+    "excerpt": "The outstanding amount of loan principal including capitalized interest but excluding other charges.",
+    "location": {
+      "cell": "D2",
+      "cell_address": "D2",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 2,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:8bf2690746ffed3136026d58496a6d97750fcaa66db1c18ee8ce7405cfd0ed93",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!A6",
+    "excerpt": "Settlement Reference",
+    "location": {
+      "cell": "A6",
+      "cell_address": "A6",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 6,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:2e42a2b6c1337dcd52c33692b8393f87b7ac16173efad78bd565d8d48b02d860",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!D6",
+    "excerpt": "A unique reference assigned to a confirmed settlement record.",
+    "location": {
+      "cell": "D6",
+      "cell_address": "D6",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 6,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:cb9d759edd47679513f7a7c498127dc21a23defc2175831997f73c70115ce707",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!A5",
+    "excerpt": "Maturity Date",
+    "location": {
+      "cell": "A5",
+      "cell_address": "A5",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 5,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:facaa872c909262ab112f9431d26575c53a1033838eb63c8bee6fc45a61f83a8",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!D5",
+    "excerpt": "The date on which the outstanding principal becomes due under the loan agreement.",
+    "location": {
+      "cell": "D5",
+      "cell_address": "D5",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 5,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:0c5cfbeacd43b1653a9b64402cc8f123b8205cb2b2cbef0efd24027e40436054",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!A5",
+    "excerpt": "Maturity Date",
+    "location": {
+      "cell": "A5",
+      "cell_address": "A5",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 5,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:6be563f6e8af3f6089503db509895a6666f1471603f9964d7526f34e4e76d804",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!D5",
+    "excerpt": "The date on which the outstanding principal becomes due under the loan agreement.",
+    "location": {
+      "cell": "D5",
+      "cell_address": "D5",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 5,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:631a779105058d7e41297dfc588c132199088007509b66de1e5e9ff538c06988",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!A7",
+    "excerpt": "Payment Amount",
+    "location": {
+      "cell": "A7",
+      "cell_address": "A7",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 7,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:c72c192919f6e3d0c1dd4165a606077919f7d98fcc98280dcb2bc2293d8ddfc6",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!D7",
+    "excerpt": "The amount of money specified in a payment instruction.",
+    "location": {
+      "cell": "D7",
+      "cell_address": "D7",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 7,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:f2f3c45b11dffa6aa6ad6396677bab1856ff7cf409cf63b54adb45bd52c1eed0",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!A9",
+    "excerpt": "Currency Code",
+    "location": {
+      "cell": "A9",
+      "cell_address": "A9",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 9,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:4edfd14ec71cbf178e86796a5a3ae6563bcd93f3201d8335183ef33884d49406",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!D9",
+    "excerpt": "A code identifying the currency in which a payment amount is denominated.",
+    "location": {
+      "cell": "D9",
+      "cell_address": "D9",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 9,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:5955bf4a2c701f71fff58af6822d165330c34d4229d4e49714493f5e2bcfcb0b",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!A6",
+    "excerpt": "Interest Rate",
+    "location": {
+      "cell": "A6",
+      "cell_address": "A6",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 6,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:57ee8c640254c1df85220071a119b6485040f8d892a7272ec6fb6aba2f45e3ae",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!D6",
+    "excerpt": "The annual rate used to calculate interest payable on the outstanding principal.",
+    "location": {
+      "cell": "D6",
+      "cell_address": "D6",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 6,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:d03e0c88a446ea78368b0477304ca63de9d2fa110ff3249a1a226aa362b2dbda",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!A8",
+    "excerpt": "Payment Amount",
+    "location": {
+      "cell": "A8",
+      "cell_address": "A8",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 8,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:eeb68db0acb8e7318fea9bdf100fd37072a19e4e93ceafc4cf0132101a5c4f06",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!D8",
+    "excerpt": "The amount of money specified in a payment instruction.",
+    "location": {
+      "cell": "D8",
+      "cell_address": "D8",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 8,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:41788878823ac4cbb55446d5e43f45b385b25cc848e301e4aa723245bbcb1fd5",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!A3",
+    "excerpt": "Loan Identifier",
+    "location": {
+      "cell": "A3",
+      "cell_address": "A3",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 3,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:27f33e8f4b915ab5c38678cf106ab5b8cc40939f7b029992db05dd5e4f802e2a",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!D3",
+    "excerpt": "A unique identifier assigned to a loan agreement.",
+    "location": {
+      "cell": "D3",
+      "cell_address": "D3",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 3,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:5d7b47028caf9bf0b4878fb547d7f03b4ba63d63bb8e810450046bc7708abc47",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!A3",
+    "excerpt": "Loan Identifier",
+    "location": {
+      "cell": "A3",
+      "cell_address": "A3",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 3,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:5013d9ef55512d940ab494397e17e59b54fb7d828c77055555a7278ec7c7fef0",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!D3",
+    "excerpt": "A unique identifier assigned to a loan agreement.",
+    "location": {
+      "cell": "D3",
+      "cell_address": "D3",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 3,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:9bf0166d3e64f4fc1531d94da28af5d8930ecb4aafef4c63a13f23ba1193fab6",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!A8",
+    "excerpt": "Value Date",
+    "location": {
+      "cell": "A8",
+      "cell_address": "A8",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 8,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:74af85d1b0c87702994a26d2cc8764efec8de950302be8c8e06939b57a41cbd6",
+    "source_id": "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a",
+    "locator": "Dictionary!D8",
+    "excerpt": "The date from which the credited or debited amount becomes effective for interest calculation.",
+    "location": {
+      "cell": "D8",
+      "cell_address": "D8",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 8,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:f5761a22f3a21595789b275c889f925e668159ae19f2b143b98b8048ed406fed",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!A4",
+    "excerpt": "Borrower Identifier",
+    "location": {
+      "cell": "A4",
+      "cell_address": "A4",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 4,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:4d5b380b62c3a8afb818c4c534d1316978c25365d694b5b1c727e7cf9b5924fa",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!D4",
+    "excerpt": "A unique identifier for the party receiving the loan proceeds.",
+    "location": {
+      "cell": "D4",
+      "cell_address": "D4",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 4,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:0057eb4037051905aefd85cd8a8a2443add26ea6221bcd6f0168afbc192bfda2",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!A2",
+    "excerpt": "Principal Amount",
+    "location": {
+      "cell": "A2",
+      "cell_address": "A2",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 2,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:f65b7bef99ea145145c2d7bd3f450de46d81be8023731e69f0aa5d5ca75fc431",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!D2",
+    "excerpt": "The outstanding amount of loan principal excluding accrued interest and charges.",
+    "location": {
+      "cell": "D2",
+      "cell_address": "D2",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 2,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:d0fc167b138267a8c38096eee55c0adfbaed0e247c7d917a66b8d7aa9abb3f4a",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!A7",
+    "excerpt": "Payment Reference",
+    "location": {
+      "cell": "A7",
+      "cell_address": "A7",
+      "column": "Business Attribute Name",
+      "column_index": 0,
+      "column_letter": "A",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 0,
+      "row": 7,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "source-locator:cdf1074b1a856c76f874fe087a06ac52d0a6ce8e6f016c553d2b4ed8ae5b1c99",
+    "source_id": "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf",
+    "locator": "Dictionary!D7",
+    "excerpt": "A unique reference assigned to a payment instruction.",
+    "location": {
+      "cell": "D7",
+      "cell_address": "D7",
+      "column": "Definition",
+      "column_index": 3,
+      "column_letter": "D",
+      "location_type": "SHEET_CELL",
+      "member": "xl/worksheets/sheet1.xml",
+      "profile_column_index": 3,
+      "row": 7,
+      "sheet": "Dictionary"
+    },
+    "type": "Exact source location from native exported evidence",
+    "revision": "1"
+  },
+  {
+    "id": "sql-1",
+    "source_id": "source-instance:semantic:0a5428e5b43dd381f3c7c96f35c3946cdcce21e3a08f6765f156198e3682a9b3",
+    "excerpt": "CREATE TABLE lending.loan (loan_id BIGINT PRIMARY KEY, borrower_id BIGINT NOT NULL);",
+    "locator": "Line 1"
+  },
+  {
+    "id": "sql-2",
+    "source_id": "source-instance:semantic:0a5428e5b43dd381f3c7c96f35c3946cdcce21e3a08f6765f156198e3682a9b3",
+    "excerpt": "CREATE TABLE lending.payment (payment_id BIGINT PRIMARY KEY, loan_id BIGINT REFERENCES lending.loan(loan_id));",
+    "locator": "Line 2"
+  },
+  {
+    "id": "sql-3",
+    "source_id": "source-instance:semantic:0a5428e5b43dd381f3c7c96f35c3946cdcce21e3a08f6765f156198e3682a9b3",
+    "excerpt": "CREATE TABLE lending.repayment (repayment_id BIGINT PRIMARY KEY, loan_id BIGINT REFERENCES lending.loan(loan_id));",
+    "locator": "Line 3"
+  }
+]

@@ -1,0 +1,108 @@
+[
+  {
+    "input": {
+      "Principal Amount": 10000
+    },
+    "contract_id": "semantic-data-contract:cea15561d87c5c1904afd0dec520c93f29229773d6156bffb6cb4f35d3df4c95",
+    "receipt": {
+      "contract": "OG_SEMANTIC_DATA_VALIDATION_RECEIPT_V1",
+      "contract_id": "semantic-data-contract:cea15561d87c5c1904afd0dec520c93f29229773d6156bffb6cb4f35d3df4c95",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:1f47b64949bf23ae90c18f196a9865a4abf5f806066e909a0c655a69b57dca71",
+      "input_sha256": "sha256:59d0938eacf6e315a0c0bb561eeca4667847aa79faa80814e5a37653d231cd9f",
+      "unknown_field_policy": "REJECT",
+      "status": "PASS",
+      "stale_contract": false,
+      "stale_reasons": [],
+      "violations": [],
+      "warnings": [],
+      "receipt_sha256": "sha256:6d5d610c6eba9c4eba72999a63b92c8ed11f2d6edda4ad0bcadd1a7c41124855",
+      "canonical_validated_object": {
+        "Principal Amount": 10000
+      },
+      "data_quality_status": "CONFORMANT"
+    }
+  },
+  {
+    "input": {
+      "Principal Amount": "10000"
+    },
+    "contract_id": "semantic-data-contract:cea15561d87c5c1904afd0dec520c93f29229773d6156bffb6cb4f35d3df4c95",
+    "receipt": {
+      "contract": "OG_SEMANTIC_DATA_VALIDATION_RECEIPT_V1",
+      "contract_id": "semantic-data-contract:cea15561d87c5c1904afd0dec520c93f29229773d6156bffb6cb4f35d3df4c95",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:1f47b64949bf23ae90c18f196a9865a4abf5f806066e909a0c655a69b57dca71",
+      "input_sha256": "sha256:fad6cc15e96c0e29c8ccba37a701f1f970d1409d8073c76f0cbbbace87e31726",
+      "unknown_field_policy": "REJECT",
+      "status": "FAIL",
+      "stale_contract": false,
+      "stale_reasons": [],
+      "violations": [
+        {
+          "field_key": "Principal Amount",
+          "code": "TYPE_MISMATCH",
+          "expected": "INTEGER",
+          "received_type": "str"
+        }
+      ],
+      "warnings": [],
+      "receipt_sha256": "sha256:232a8f860f1db329e43d68f1585713c407ea027a2389262e6cd81f64de97599c",
+      "canonical_validated_object": null,
+      "data_quality_status": "CONTRACT_VIOLATION"
+    }
+  },
+  {
+    "input": {
+      "Principal Amount": 10000
+    },
+    "contract_id": "semantic-data-contract:01c369ab48b9dfd8f30c4b88774d70b2f96b7e7774c9952ab4af74732870a911",
+    "receipt": {
+      "contract": "OG_SEMANTIC_DATA_VALIDATION_RECEIPT_V1",
+      "contract_id": "semantic-data-contract:01c369ab48b9dfd8f30c4b88774d70b2f96b7e7774c9952ab4af74732870a911",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:1c1a1bd31e33736330a628abf57e30184e4ac2bbeb781a2739f9e24a20511d28",
+      "input_sha256": "sha256:59d0938eacf6e315a0c0bb561eeca4667847aa79faa80814e5a37653d231cd9f",
+      "unknown_field_policy": "REJECT",
+      "status": "PASS",
+      "stale_contract": false,
+      "stale_reasons": [],
+      "violations": [],
+      "warnings": [],
+      "receipt_sha256": "sha256:c4e23e13bcd43327a0fd3d782280fdf44c35007c791af8a30d4ec2ea9e952f30",
+      "canonical_validated_object": {
+        "Principal Amount": 10000
+      },
+      "data_quality_status": "CONFORMANT"
+    }
+  },
+  {
+    "input": {
+      "Principal Amount": "10000"
+    },
+    "contract_id": "semantic-data-contract:01c369ab48b9dfd8f30c4b88774d70b2f96b7e7774c9952ab4af74732870a911",
+    "receipt": {
+      "contract": "OG_SEMANTIC_DATA_VALIDATION_RECEIPT_V1",
+      "contract_id": "semantic-data-contract:01c369ab48b9dfd8f30c4b88774d70b2f96b7e7774c9952ab4af74732870a911",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:1c1a1bd31e33736330a628abf57e30184e4ac2bbeb781a2739f9e24a20511d28",
+      "input_sha256": "sha256:fad6cc15e96c0e29c8ccba37a701f1f970d1409d8073c76f0cbbbace87e31726",
+      "unknown_field_policy": "REJECT",
+      "status": "FAIL",
+      "stale_contract": false,
+      "stale_reasons": [],
+      "violations": [
+        {
+          "field_key": "Principal Amount",
+          "code": "TYPE_MISMATCH",
+          "expected": "INTEGER",
+          "received_type": "str"
+        }
+      ],
+      "warnings": [],
+      "receipt_sha256": "sha256:bbe9c317d08df932a11e694ebb692880dc064e4a852c86c11838e1b73c3862df",
+      "canonical_validated_object": null,
+      "data_quality_status": "CONTRACT_VIOLATION"
+    }
+  }
+]

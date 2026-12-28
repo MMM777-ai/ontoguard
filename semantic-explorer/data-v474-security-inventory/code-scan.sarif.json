@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "ExampleScanner",
+          "version": "2.4.0",
+          "rules": [
+            {
+              "id": "CRYPTO-014",
+              "name": "QuantumVulnerableSignature",
+              "shortDescription": {
+                "text": "A signature algorithm that a cryptographically relevant quantum computer could break."
+              },
+              "defaultConfiguration": {
+                "level": "note"
+              }
+            },
+            {
+              "id": "LOG-007",
+              "name": "SensitiveValueInLog",
+              "shortDescription": {
+                "text": "A log statement that can write a customer account number."
+              },
+              "defaultConfiguration": {
+                "level": "warning"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "CRYPTO-014",
+          "ruleIndex": 0,
+          "level": "note",
+          "message": {
+            "text": "RSA-2048 is used to sign payment instructions."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/gateway/signing.java"
+                },
+                "region": {
+                  "startLine": 88
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "LOG-007",
+          "ruleIndex": 1,
+          "level": "warning",
+          "message": {
+            "text": "An account number may be written to the log."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "src/gateway/audit.java"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

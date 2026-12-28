@@ -1,0 +1,4 @@
+Synthetic bank repayment policy
+A borrower must repay outstanding principal by the agreed maturity date, unless an authorized extension is recorded. A payment instruction must be approved before submission. Payment settlement requires confirmed receipt of funds; a submitted instruction alone does not establish settlement. The payment reference identifies the instruction, not an independent proof of transfer.
+
+Repayment Obligation means the duty of a borrower to repay outstanding principal by the agreed maturity date unless an authorized extension is recorded.

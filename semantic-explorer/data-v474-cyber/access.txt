@@ -1,0 +1,2 @@
+Security access policy
+An account owner must review privileged accounts every quarter. A service account requires a named owner.

@@ -1,0 +1,19 @@
+{
+  "run_id": "5ed231419f3b4d8c959a6ca0bc062bb6",
+  "release": "1.89.474",
+  "native_hashes": {
+    "xlsx.xlsx": "c4fa57a46e0abafad4db5da9704139a91a36b1f43b440b3c1c09589449e92a59",
+    "jsonl.jsonl": "fb9945f0870b4501e465b3d30bf2c9bfae03139a9e83c8fda23a45f164ec3460",
+    "turtle.ttl": "c3e6114d62d27c01cd54aaaf10b4b3d5feefe60078530182246a7a3098ee77b0"
+  },
+  "counts": {
+    "concepts": 44,
+    "relationships": 8,
+    "review": 9,
+    "evidence": 83,
+    "lifecycle": 33
+  },
+  "receipt_sha256": "sha256:6d46584d1358da60de57e8f912b8681b2e309a1b0c3550027b2c51f7bc3eee76",
+  "qualification": "QUALIFIED",
+  "scope": "Synthetic inputs. Native workbook concept IDs matched to JSONL, graph endpoints checked, source cells reread, RDF parsed."
+}

@@ -1,0 +1,773 @@
+{
+  "contract": "OG_SEMANTIC_DATA_CONTRACT_V1",
+  "asset_id": "compiled-asset:5ed231419f3b4d8c959a6ca0bc062bb6",
+  "revision": 1,
+  "compiler_generation_id": "compiled-generation:5ed231419f3b4d8c959a6ca0bc062bb6",
+  "contracts": [
+    {
+      "contract": "OG_SEMANTIC_DATA_CONTRACT_V1",
+      "asset_id": "compiled-asset:5ed231419f3b4d8c959a6ca0bc062bb6",
+      "semantic_owner": {
+        "semantic_owner_id": "term:3f7c79d3293dcdcc3584539b8e78c67b5b679d369dae6832bf4972d871b6958d",
+        "semantic_owner_label": "",
+        "business_meaning": "",
+        "business_domain": "",
+        "concept_category": "",
+        "ontology_role": "",
+        "class": "",
+        "semantic_standing": "",
+        "source_ids": []
+      },
+      "fields": [
+        {
+          "field_key": "Borrower Identifier",
+          "property_id": "concept-sense-property:40049ad94b5c9572c4913b44c6963b70380dd48159eca930e84292baeda926a9",
+          "preferred_label": "Borrower Identifier",
+          "business_meaning": "A unique identifier for the party receiving the loan proceeds.",
+          "business_domain": "Loan",
+          "concept_category": "Identifier-like",
+          "ontology_role": "IDENTIFIER",
+          "class": "Identifier",
+          "semantic_owner_id": "term:3f7c79d3293dcdcc3584539b8e78c67b5b679d369dae6832bf4972d871b6958d",
+          "physical_type": "STRING",
+          "declared_value_type": "String",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a"
+          ],
+          "evidence_ids": [
+            "provenance-summary:2fb3f237e8274c112b70d7ec9612b0dac0ee0bda2650afdb2cf6e73cb923ecbf",
+            "provenance-summary:9dc8bea2027bb9e60134222a4f305be0c55307fd6e774000dd2f66459ad078d6"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Loan Identifier",
+          "property_id": "concept-sense-property:bbd254fd4dc7f1a248c9105f222e31c04b356dedda763d37711ce1e199a622c2",
+          "preferred_label": "Loan Identifier",
+          "business_meaning": "A unique identifier assigned to a loan agreement.",
+          "business_domain": "Loan",
+          "concept_category": "Identifier-like",
+          "ontology_role": "IDENTIFIER",
+          "class": "Identifier",
+          "semantic_owner_id": "term:3f7c79d3293dcdcc3584539b8e78c67b5b679d369dae6832bf4972d871b6958d",
+          "physical_type": "STRING",
+          "declared_value_type": "String",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "CANDIDATE",
+          "source_ids": [
+            "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a"
+          ],
+          "evidence_ids": [
+            "provenance-summary:024808692aeaf9b56e9f1872104bd05587d5cf03493a95f64e9d7d26ff72f301",
+            "provenance-summary:4203ffdedb375b4436e18e8257292c84d5039e276119b191b7dd6d20a34a4f5d"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Maturity Date",
+          "property_id": "concept-sense-property:7d4c14e2e94baa86174150ac8a37027ebdf7b6f09a306a1e78fef062c3b7dda7",
+          "preferred_label": "Maturity Date",
+          "business_meaning": "The date on which the outstanding principal becomes due under the loan agreement.",
+          "business_domain": "Loan",
+          "concept_category": "Property-like",
+          "ontology_role": "PROPERTY",
+          "class": "Property",
+          "semantic_owner_id": "term:3f7c79d3293dcdcc3584539b8e78c67b5b679d369dae6832bf4972d871b6958d",
+          "physical_type": "STRING",
+          "declared_value_type": "Date",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a"
+          ],
+          "evidence_ids": [
+            "provenance-summary:44e91ad0fbb16b126ec86c7f11989c139c2f3509dc6d10573517b292b86727ae",
+            "provenance-summary:4bdb4c5cba9b44cd5458f71de59b0c908f415455051b06135d8c1bb731e9ec8e"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Principal Amount",
+          "property_id": "concept-sense-property:5a54b19006363be11150106f608e8972ef6d44af150764ed9fd35637a52a6e56",
+          "preferred_label": "Principal Amount",
+          "business_meaning": "The outstanding amount of loan principal including capitalized interest but excluding other charges.",
+          "business_domain": "Loan",
+          "concept_category": "Measurement-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:3f7c79d3293dcdcc3584539b8e78c67b5b679d369dae6832bf4972d871b6958d",
+          "physical_type": "INTEGER",
+          "declared_value_type": "Integer",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a"
+          ],
+          "evidence_ids": [
+            "provenance-summary:9a2cad3fc41052e3fb87722a862fcf4bd98df3351fe43a9fde59008c591f1c06",
+            "provenance-summary:a446aa944ff3849f65eee7dbec5f401bdd7a9a8abe417bcd085d820b99ada22e"
+          ],
+          "relationship_ids": []
+        }
+      ],
+      "relationship_fingerprint": {
+        "count": 0,
+        "sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "relationships": [],
+        "truncated": false
+      },
+      "unknown_field_policy": "REJECT",
+      "coercion_policy": "PROHIBITED",
+      "exact_decimal_policy": "EXACT_DECIMAL_LEXICAL_OR_DECIMAL_OBJECT",
+      "contract_id": "semantic-data-contract:01c369ab48b9dfd8f30c4b88774d70b2f96b7e7774c9952ab4af74732870a911",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:1c1a1bd31e33736330a628abf57e30184e4ac2bbeb781a2739f9e24a20511d28",
+      "contract_binding_sha256": "sha256:3319b450d5f902daaac23e18bcdac5487ef30f35601927615e30f1ba50c4c893",
+      "certification_status": "CERTIFIED",
+      "certification_reasons": [],
+      "ai_readiness": "AI_READY",
+      "duplicate_field_keys": []
+    },
+    {
+      "contract": "OG_SEMANTIC_DATA_CONTRACT_V1",
+      "asset_id": "compiled-asset:5ed231419f3b4d8c959a6ca0bc062bb6",
+      "semantic_owner": {
+        "semantic_owner_id": "term:475bd319f779bf4c8af294fcaa62b896a0710dbee3a3ed7a5b2021ca8a14806f",
+        "semantic_owner_label": "",
+        "business_meaning": "",
+        "business_domain": "",
+        "concept_category": "",
+        "ontology_role": "",
+        "class": "",
+        "semantic_standing": "",
+        "source_ids": []
+      },
+      "fields": [
+        {
+          "field_key": "loan_id",
+          "property_id": "concept-sense-property:cb5a31601bac8975763fe9c016bfb47c05ab9f7f108ad6aa8eaaba36f9d9c74f",
+          "preferred_label": "loan_id",
+          "business_meaning": "The “loan” that each “repayment” refers to, declared as a foreign key to its “loan_id”.",
+          "business_domain": "Repayments",
+          "concept_category": "Property-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:475bd319f779bf4c8af294fcaa62b896a0710dbee3a3ed7a5b2021ca8a14806f",
+          "physical_type": "INTEGER",
+          "declared_value_type": "integer",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:0a5428e5b43dd381f3c7c96f35c3946cdcce21e3a08f6765f156198e3682a9b3"
+          ],
+          "evidence_ids": [
+            "provenance-summary:04c85799b8e3d12208ecb3351a607357bb753a2b8d38f0f946292065d7cafd8e",
+            "provenance-summary:3517973a81cab6116e7ea48df2dbb05f37db47e4d200488d2c453e350d275188"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "repayment_id",
+          "property_id": "concept-sense-property:46846f15c959ef8eb9cbb3e55fd57e9498195a6662163754ae4af27e60ad776b",
+          "preferred_label": "repayment_id",
+          "business_meaning": "The identifier of each “repayment”, declared as its primary key.",
+          "business_domain": "Repayments",
+          "concept_category": "Identifier-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:475bd319f779bf4c8af294fcaa62b896a0710dbee3a3ed7a5b2021ca8a14806f",
+          "physical_type": "INTEGER",
+          "declared_value_type": "integer",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:0a5428e5b43dd381f3c7c96f35c3946cdcce21e3a08f6765f156198e3682a9b3"
+          ],
+          "evidence_ids": [
+            "provenance-summary:debaa897eeb0a7902656fab12cc76443bc2b9d14d4775a80f9fe01ae7f8faefc"
+          ],
+          "relationship_ids": []
+        }
+      ],
+      "relationship_fingerprint": {
+        "count": 0,
+        "sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "relationships": [],
+        "truncated": false
+      },
+      "unknown_field_policy": "REJECT",
+      "coercion_policy": "PROHIBITED",
+      "exact_decimal_policy": "EXACT_DECIMAL_LEXICAL_OR_DECIMAL_OBJECT",
+      "contract_id": "semantic-data-contract:8518c13ad6b610e46ed558ba834a4f22fb9e808d60b29fd3cc69c187f2b6fc4e",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:cc1a06f11b10152f04e1b5217dee3d73274d7b4da06d7bc85391c8813c64b0d7",
+      "contract_binding_sha256": "sha256:88a4f5b54d2ad4f5991544ad58c35604de183645f53dd32cfc0abdc46a7b630b",
+      "certification_status": "CERTIFIED",
+      "certification_reasons": [],
+      "ai_readiness": "AI_READY",
+      "duplicate_field_keys": []
+    },
+    {
+      "contract": "OG_SEMANTIC_DATA_CONTRACT_V1",
+      "asset_id": "compiled-asset:5ed231419f3b4d8c959a6ca0bc062bb6",
+      "semantic_owner": {
+        "semantic_owner_id": "term:47614397dc91aefdbe73720ebc8fef10e3e06d0a42b56e1774062f8eb1c9d456",
+        "semantic_owner_label": "",
+        "business_meaning": "",
+        "business_domain": "",
+        "concept_category": "",
+        "ontology_role": "",
+        "class": "",
+        "semantic_standing": "",
+        "source_ids": []
+      },
+      "fields": [
+        {
+          "field_key": "loan_id",
+          "property_id": "concept-sense-property:083e676ca7f6f4395d02477f5c251413c3b5178570f4d0af51ae49b964d65e47",
+          "preferred_label": "loan_id",
+          "business_meaning": "The identifier of each “loan”, declared as its primary key.",
+          "business_domain": "Loans",
+          "concept_category": "Identifier-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:47614397dc91aefdbe73720ebc8fef10e3e06d0a42b56e1774062f8eb1c9d456",
+          "physical_type": "INTEGER",
+          "declared_value_type": "integer",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:0a5428e5b43dd381f3c7c96f35c3946cdcce21e3a08f6765f156198e3682a9b3"
+          ],
+          "evidence_ids": [
+            "provenance-summary:85311cfdb9b18100ca0bba241e8c45870f9b15c1c5fd35958a2a5e914fd16ba1",
+            "provenance-summary:d2e3a010f44c51db37950a69a3c93f92699af54dcb84324cf765817e33adfcf3"
+          ],
+          "relationship_ids": []
+        }
+      ],
+      "relationship_fingerprint": {
+        "count": 0,
+        "sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "relationships": [],
+        "truncated": false
+      },
+      "unknown_field_policy": "REJECT",
+      "coercion_policy": "PROHIBITED",
+      "exact_decimal_policy": "EXACT_DECIMAL_LEXICAL_OR_DECIMAL_OBJECT",
+      "contract_id": "semantic-data-contract:8b361b4f7bdbf08c96b2e11a6716e5f8380742815d4a4b6236aaaacb02fceef5",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:b4eac94eff7e14cdb5625e6356fa00b511378aaeb7193f1e38c4e5c4139ac542",
+      "contract_binding_sha256": "sha256:e327f9c4ec9834c25eee3f6c39745a24efb64acec7014d9f7f7cea859fdf0ccc",
+      "certification_status": "CERTIFIED",
+      "certification_reasons": [],
+      "ai_readiness": "AI_READY",
+      "duplicate_field_keys": []
+    },
+    {
+      "contract": "OG_SEMANTIC_DATA_CONTRACT_V1",
+      "asset_id": "compiled-asset:5ed231419f3b4d8c959a6ca0bc062bb6",
+      "semantic_owner": {
+        "semantic_owner_id": "term:5bb5e4600ba7e3d857d4669b3f20340ac26b80f761bf3e47132e05935e81a97f",
+        "semantic_owner_label": "",
+        "business_meaning": "",
+        "business_domain": "",
+        "concept_category": "",
+        "ontology_role": "",
+        "class": "",
+        "semantic_standing": "",
+        "source_ids": []
+      },
+      "fields": [
+        {
+          "field_key": "Borrower Identifier",
+          "property_id": "concept-sense-property:dad6e86a9f94d810d2482e398ae80fe37caa36f3ae98e59d739e70df307ca38e",
+          "preferred_label": "Borrower Identifier",
+          "business_meaning": "A unique identifier for the party receiving the loan proceeds.",
+          "business_domain": "Loan",
+          "concept_category": "Identifier-like",
+          "ontology_role": "IDENTIFIER",
+          "class": "Identifier",
+          "semantic_owner_id": "term:5bb5e4600ba7e3d857d4669b3f20340ac26b80f761bf3e47132e05935e81a97f",
+          "physical_type": "STRING",
+          "declared_value_type": "String",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf"
+          ],
+          "evidence_ids": [
+            "provenance-summary:37a9fc427e63063fac8723a35f016452c5f3587a3f207ef74f368a6fba56e49e",
+            "provenance-summary:733a109c003ef2a75c5526ec38053bfb24a3cbe95720734a5d26b90661eae949"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Interest Rate",
+          "property_id": "concept-sense-property:9ce83658632a102ff3c2aa1cb8306f22665bff5f5e503984f327b599b3377171",
+          "preferred_label": "Interest Rate",
+          "business_meaning": "The annual rate used to calculate interest payable on the outstanding principal.",
+          "business_domain": "Loan",
+          "concept_category": "Measurement-like",
+          "ontology_role": "METRIC",
+          "class": "Metric",
+          "semantic_owner_id": "term:5bb5e4600ba7e3d857d4669b3f20340ac26b80f761bf3e47132e05935e81a97f",
+          "physical_type": "DECIMAL_EXACT",
+          "declared_value_type": "Decimal",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf"
+          ],
+          "evidence_ids": [
+            "provenance-summary:93c9ff26e4249aeceb3acad8b93599d71031d8d55743ff77118e6e10d2c4ec8a",
+            "provenance-summary:a713008a6117e9002a8027f150267489c06e2fa40c60a88b1ac5b283fee503a4"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Loan Identifier",
+          "property_id": "concept-sense-property:d355fe2385a46e2489d878c09e880948da89f32b9232125c23528d03b3aa9416",
+          "preferred_label": "Loan Identifier",
+          "business_meaning": "A unique identifier assigned to a loan agreement.",
+          "business_domain": "Loan",
+          "concept_category": "Identifier-like",
+          "ontology_role": "IDENTIFIER",
+          "class": "Identifier",
+          "semantic_owner_id": "term:5bb5e4600ba7e3d857d4669b3f20340ac26b80f761bf3e47132e05935e81a97f",
+          "physical_type": "STRING",
+          "declared_value_type": "String",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "CANDIDATE",
+          "source_ids": [
+            "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf"
+          ],
+          "evidence_ids": [
+            "provenance-summary:0705dfc2b051bf497ca1931844a8a104e7253b6aa60f581d5c6dc785ae9b8002",
+            "provenance-summary:b778547efacff50f9aa15a7ebc13eabf4742420f6532155714c011fe6fbb68e7"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Maturity Date",
+          "property_id": "concept-sense-property:7bf88b5c8c3d16f962b0c7d415baa782c94b56bc6c3e6a0a89d295286b3af805",
+          "preferred_label": "Maturity Date",
+          "business_meaning": "The date on which the outstanding principal becomes due under the loan agreement.",
+          "business_domain": "Loan",
+          "concept_category": "Property-like",
+          "ontology_role": "PROPERTY",
+          "class": "Property",
+          "semantic_owner_id": "term:5bb5e4600ba7e3d857d4669b3f20340ac26b80f761bf3e47132e05935e81a97f",
+          "physical_type": "STRING",
+          "declared_value_type": "Date",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf"
+          ],
+          "evidence_ids": [
+            "provenance-summary:1eb72f5984c8f797280b3557acc4b92f68723a1018cd645b51f2b660ab996096",
+            "provenance-summary:8470eccb58080af3faaeb89cee426248405ebecb845a812b54139713f1dc6d5c"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Principal Amount",
+          "property_id": "concept-sense-property:e4f324c11e158569fe5555050e654d3f362893987477e909a4cd13ba7e99a3c5",
+          "preferred_label": "Principal Amount",
+          "business_meaning": "The outstanding amount of loan principal excluding accrued interest and charges.",
+          "business_domain": "Loan",
+          "concept_category": "Measurement-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:5bb5e4600ba7e3d857d4669b3f20340ac26b80f761bf3e47132e05935e81a97f",
+          "physical_type": "INTEGER",
+          "declared_value_type": "Integer",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf"
+          ],
+          "evidence_ids": [
+            "provenance-summary:5ac43016dabd19dd070b428bf170abaafe203c2358c1a4f5c0e8a59a0d916f47",
+            "provenance-summary:d847805351914ff0f2beada0a61edb795025b591884733c8e507a83eba34da9b"
+          ],
+          "relationship_ids": []
+        }
+      ],
+      "relationship_fingerprint": {
+        "count": 0,
+        "sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "relationships": [],
+        "truncated": false
+      },
+      "unknown_field_policy": "REJECT",
+      "coercion_policy": "PROHIBITED",
+      "exact_decimal_policy": "EXACT_DECIMAL_LEXICAL_OR_DECIMAL_OBJECT",
+      "contract_id": "semantic-data-contract:cea15561d87c5c1904afd0dec520c93f29229773d6156bffb6cb4f35d3df4c95",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:1f47b64949bf23ae90c18f196a9865a4abf5f806066e909a0c655a69b57dca71",
+      "contract_binding_sha256": "sha256:19e7a732987828a819e2ee04709becdf5666a331c5ee59dbdd15146975f0d198",
+      "certification_status": "CERTIFIED",
+      "certification_reasons": [],
+      "ai_readiness": "AI_READY",
+      "duplicate_field_keys": []
+    },
+    {
+      "contract": "OG_SEMANTIC_DATA_CONTRACT_V1",
+      "asset_id": "compiled-asset:5ed231419f3b4d8c959a6ca0bc062bb6",
+      "semantic_owner": {
+        "semantic_owner_id": "term:6d89af839745a563c69e891013e2c699bd57ca11b829c66ea91184fef7c942a7",
+        "semantic_owner_label": "",
+        "business_meaning": "",
+        "business_domain": "",
+        "concept_category": "",
+        "ontology_role": "",
+        "class": "",
+        "semantic_standing": "",
+        "source_ids": []
+      },
+      "fields": [
+        {
+          "field_key": "Currency Code",
+          "property_id": "concept-sense-property:993055bd943fef77d9b887b4dd6eeb69ef65faa999666c55448ca9edea42a955",
+          "preferred_label": "Currency Code",
+          "business_meaning": "A code identifying the currency in which a payment amount is denominated.",
+          "business_domain": "Payments",
+          "concept_category": "Property-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:6d89af839745a563c69e891013e2c699bd57ca11b829c66ea91184fef7c942a7",
+          "physical_type": "STRING",
+          "declared_value_type": "String",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf"
+          ],
+          "evidence_ids": [
+            "provenance-summary:057e34ff351bb54ea770265a8e4fc5888c462bed5a731f8946d4725f21684933"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Payment Amount",
+          "property_id": "concept-sense-property:b6754b98e50e911399796a76d13926131f0c95b647e2b873a4e50d9657fb13f0",
+          "preferred_label": "Payment Amount",
+          "business_meaning": "The amount of money specified in a payment instruction.",
+          "business_domain": "Payments",
+          "concept_category": "Measurement-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:6d89af839745a563c69e891013e2c699bd57ca11b829c66ea91184fef7c942a7",
+          "physical_type": "INTEGER",
+          "declared_value_type": "Integer",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf"
+          ],
+          "evidence_ids": [
+            "provenance-summary:68ffa6b58125ffd6fc4dbe45a1a475f779b91f1adf6d97cd58e8b50c03948004",
+            "provenance-summary:77d4167e87ab1b19fa55669467e705bf0740d2b04a7919e2598e78e3520afe19"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Payment Reference",
+          "property_id": "concept-sense-property:e7073d19cc4bdd35c2435d85eb641758db1b9e20f5ef1b6fddf7e8866a040b70",
+          "preferred_label": "Payment Reference",
+          "business_meaning": "A unique reference assigned to a payment instruction.",
+          "business_domain": "Payments",
+          "concept_category": "Property-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:6d89af839745a563c69e891013e2c699bd57ca11b829c66ea91184fef7c942a7",
+          "physical_type": "STRING",
+          "declared_value_type": "String",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:b75322cb1e6b994c8f87b5e634ea128c2e897f8605a86c51a223a696c6a6b7bf"
+          ],
+          "evidence_ids": [
+            "provenance-summary:ca817af1abc60ac51122f3c5dda4b47d76e7916e1a1d2f8f5173a97352839249",
+            "provenance-summary:f043c45c0061083c28515b12baad662a8ec05ee30b71a6342d07de8f1709edff"
+          ],
+          "relationship_ids": []
+        }
+      ],
+      "relationship_fingerprint": {
+        "count": 0,
+        "sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "relationships": [],
+        "truncated": false
+      },
+      "unknown_field_policy": "REJECT",
+      "coercion_policy": "PROHIBITED",
+      "exact_decimal_policy": "EXACT_DECIMAL_LEXICAL_OR_DECIMAL_OBJECT",
+      "contract_id": "semantic-data-contract:278f669fdf2b9e5dd8d47a9a7c49b504e5313905193420ce5a1a99bc8a303bbe",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:21f05db983b7f4ab202ee0b3518f0fbb8335f82adac9c86bea3c9d75b8ac8c2a",
+      "contract_binding_sha256": "sha256:d6d7c7e3acf28786b9c2a82b248e991844fdf33f3c4c071a23582b49495c884c",
+      "certification_status": "CERTIFIED",
+      "certification_reasons": [],
+      "ai_readiness": "AI_READY",
+      "duplicate_field_keys": []
+    },
+    {
+      "contract": "OG_SEMANTIC_DATA_CONTRACT_V1",
+      "asset_id": "compiled-asset:5ed231419f3b4d8c959a6ca0bc062bb6",
+      "semantic_owner": {
+        "semantic_owner_id": "term:a18b083cda7683b5aa90da6f71c1b222eb2b82c4e6aa624bc7ac2f6070b8b290",
+        "semantic_owner_label": "",
+        "business_meaning": "",
+        "business_domain": "",
+        "concept_category": "",
+        "ontology_role": "",
+        "class": "",
+        "semantic_standing": "",
+        "source_ids": []
+      },
+      "fields": [
+        {
+          "field_key": "loan_id",
+          "property_id": "concept-sense-property:3a373df2d59a8114c3874bc6658776bcb1f3c0291ec593466acedfcdcbd29dd3",
+          "preferred_label": "loan_id",
+          "business_meaning": "The “loan” that each “payment” refers to, declared as a foreign key to its “loan_id”.",
+          "business_domain": "Payments",
+          "concept_category": "Property-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:a18b083cda7683b5aa90da6f71c1b222eb2b82c4e6aa624bc7ac2f6070b8b290",
+          "physical_type": "INTEGER",
+          "declared_value_type": "integer",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:0a5428e5b43dd381f3c7c96f35c3946cdcce21e3a08f6765f156198e3682a9b3"
+          ],
+          "evidence_ids": [
+            "provenance-summary:40aeab5bd1e0b2dccd16f109527e508c04e0775db0a7fa00510bc2bb97e2a1ef",
+            "provenance-summary:4cf90f2b80a3b18639e758ac817dcdef452bdb241412225984e0f872fe81e7f6"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "payment_id",
+          "property_id": "concept-sense-property:202753585e1dbc57a58d84a20f203841b000ee1d419cf5b523ee9d221ee60215",
+          "preferred_label": "payment_id",
+          "business_meaning": "The identifier of each “payment”, declared as its primary key.",
+          "business_domain": "Payments",
+          "concept_category": "Identifier-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:a18b083cda7683b5aa90da6f71c1b222eb2b82c4e6aa624bc7ac2f6070b8b290",
+          "physical_type": "INTEGER",
+          "declared_value_type": "integer",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:0a5428e5b43dd381f3c7c96f35c3946cdcce21e3a08f6765f156198e3682a9b3"
+          ],
+          "evidence_ids": [
+            "provenance-summary:3c2a0008b46abf46048ed7fa96f77ccbedc9ea01bc225fc6d350c084e6e40b5b",
+            "provenance-summary:3df6a3d470cfb25dd287324932bfe17e64021524b8f3e69f3ef29fb1c743b079"
+          ],
+          "relationship_ids": []
+        }
+      ],
+      "relationship_fingerprint": {
+        "count": 0,
+        "sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "relationships": [],
+        "truncated": false
+      },
+      "unknown_field_policy": "REJECT",
+      "coercion_policy": "PROHIBITED",
+      "exact_decimal_policy": "EXACT_DECIMAL_LEXICAL_OR_DECIMAL_OBJECT",
+      "contract_id": "semantic-data-contract:b90a4ced09755aa7dd3d5efededfe399830d27770c3bf01e7ca31601a133bae8",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:ccd1e048239a02462f88cb9e8919ccc51bd2dad179a7afe0400203465996980b",
+      "contract_binding_sha256": "sha256:5485fbfc6426b87f3182f0a4d7bd5ae5779a0c95cd19ca7b1b1fa9168149b4c2",
+      "certification_status": "CERTIFIED",
+      "certification_reasons": [],
+      "ai_readiness": "AI_READY",
+      "duplicate_field_keys": []
+    },
+    {
+      "contract": "OG_SEMANTIC_DATA_CONTRACT_V1",
+      "asset_id": "compiled-asset:5ed231419f3b4d8c959a6ca0bc062bb6",
+      "semantic_owner": {
+        "semantic_owner_id": "term:f9260e66fa5acd062606b3b01def41632e8af8cf516aae8b0ebe18c42a31e2f7",
+        "semantic_owner_label": "",
+        "business_meaning": "",
+        "business_domain": "",
+        "concept_category": "",
+        "ontology_role": "",
+        "class": "",
+        "semantic_standing": "",
+        "source_ids": []
+      },
+      "fields": [
+        {
+          "field_key": "Payment Amount",
+          "property_id": "concept-sense-property:7fc4095dfeb8545890e3e8e256917ba6ffd59b411a1f9dcf2b7038996b19ab49",
+          "preferred_label": "Payment Amount",
+          "business_meaning": "The amount of money specified in a payment instruction.",
+          "business_domain": "Payments",
+          "concept_category": "Measurement-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:f9260e66fa5acd062606b3b01def41632e8af8cf516aae8b0ebe18c42a31e2f7",
+          "physical_type": "INTEGER",
+          "declared_value_type": "Integer",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a"
+          ],
+          "evidence_ids": [
+            "provenance-summary:283cba62a92f399bae40ea85ea9f4dacfaa14f24eaf28256af03fe0536c5bb47",
+            "provenance-summary:9615e74e4cabb52492f8ab452671bfece4a2b5e18a5216eb67d22035c0e5d87a"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Settlement Reference",
+          "property_id": "concept-sense-property:6dd70bc7fba9a7300af1639fe9b972c15186b44ae38a9e7d8bb91bc9f756839b",
+          "preferred_label": "Settlement Reference",
+          "business_meaning": "A unique reference assigned to a confirmed settlement record.",
+          "business_domain": "Payments",
+          "concept_category": "Property-like",
+          "ontology_role": "PROPERTY",
+          "class": "property",
+          "semantic_owner_id": "term:f9260e66fa5acd062606b3b01def41632e8af8cf516aae8b0ebe18c42a31e2f7",
+          "physical_type": "STRING",
+          "declared_value_type": "String",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a"
+          ],
+          "evidence_ids": [
+            "provenance-summary:072254ef35874f23634c45277d2d57731bb5d2e80d7e2fa9e567619bef2a90f5"
+          ],
+          "relationship_ids": []
+        },
+        {
+          "field_key": "Value Date",
+          "property_id": "concept-sense-property:d8b12c5d461ad27644e5c9a74c29f1225c66633af3d5897eef93d096a5ded489",
+          "preferred_label": "Value Date",
+          "business_meaning": "The date from which the credited or debited amount becomes effective for interest calculation.",
+          "business_domain": "Payments",
+          "concept_category": "Property-like",
+          "ontology_role": "PROPERTY",
+          "class": "Property",
+          "semantic_owner_id": "term:f9260e66fa5acd062606b3b01def41632e8af8cf516aae8b0ebe18c42a31e2f7",
+          "physical_type": "STRING",
+          "declared_value_type": "Date",
+          "required": false,
+          "nullability": "UNKNOWN",
+          "cardinality": null,
+          "constraints": {},
+          "semantic_standing": "ESTABLISHED",
+          "source_ids": [
+            "source-instance:semantic:5d6defbe29b23b007282d723f9611e45446639f20760e620a864b87d99d0d99a"
+          ],
+          "evidence_ids": [
+            "provenance-summary:4f734ec44ef9f6afc066fb83960bb45cf7a33e48bb0f59e6e947f43ee82f811a",
+            "provenance-summary:d7062f4aac3b2b5d8d9c4141b03254eda9dbe18568d061c05d7fd18855898b43"
+          ],
+          "relationship_ids": []
+        }
+      ],
+      "relationship_fingerprint": {
+        "count": 0,
+        "sha256": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "relationships": [],
+        "truncated": false
+      },
+      "unknown_field_policy": "REJECT",
+      "coercion_policy": "PROHIBITED",
+      "exact_decimal_policy": "EXACT_DECIMAL_LEXICAL_OR_DECIMAL_OBJECT",
+      "contract_id": "semantic-data-contract:a153a217836ecf537d1f9b1b206b66214fd1d52a74e68817537844dc928b705a",
+      "contract_version": 1,
+      "contract_content_sha256": "sha256:1a2dceece6329c8cae8d891794312096db809de39adba6bc6ba49265dce8c741",
+      "contract_binding_sha256": "sha256:ece94cb2f11720ed8e582f5a8f181cf0dd3a555ecf35a685fe1ccefddff5b75e",
+      "certification_status": "CERTIFIED",
+      "certification_reasons": [],
+      "ai_readiness": "AI_READY",
+      "duplicate_field_keys": []
+    }
+  ],
+  "summary": {
+    "contract_count": 7,
+    "certified_contract_count": 7,
+    "review_required_contract_count": 0,
+    "property_count": 20,
+    "contracted_property_count": 20,
+    "contract_coverage": 1.0,
+    "uncontracted_property_count": 0
+  },
+  "uncontracted_fields": []
+}

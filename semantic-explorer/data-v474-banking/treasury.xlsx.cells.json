@@ -1,0 +1,22 @@
+{
+  "Treasury glossary!A1": "Term",
+  "Treasury glossary!B1": "Definition",
+  "Treasury glossary!C1": "Business Domain",
+  "Treasury glossary!D1": "Parent",
+  "Treasury glossary!A2": "Payment Instruction",
+  "Treasury glossary!B2": "A request directing a payment processor to transfer funds to a specified recipient.",
+  "Treasury glossary!C2": "Payments",
+  "Treasury glossary!D2": "Payment Authorization",
+  "Treasury glossary!A3": "Payment Settlement",
+  "Treasury glossary!B3": "The event in which a receiving bank acknowledges receipt of a payment instruction, before transfer is final.",
+  "Treasury glossary!C3": "Payments",
+  "Treasury glossary!D3": "Payment Execution",
+  "Treasury glossary!A4": "Payment Execution",
+  "Treasury glossary!B4": "The event in which a payment processor performs a specified transfer of funds.",
+  "Treasury glossary!C4": "Payments",
+  "Treasury glossary!D4": "Payment Submission",
+  "Treasury glossary!A5": "Payment Reversal",
+  "Treasury glossary!B5": "A subsequent transaction reversing a previously executed payment.",
+  "Treasury glossary!C5": "Payments",
+  "Treasury glossary!D5": "Payment Execution"
+}

@@ -1,0 +1,3 @@
+Access review policy
+A service owner must review privileged access before deployment if the service handles restricted data.
+An exception requires written approval from the security lead.
