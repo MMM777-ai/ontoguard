@@ -1,0 +1,197 @@
+{
+  "release": "1.89.474",
+  "run_id": "f2be37a845ef40ebade05115890b7d80",
+  "scope": "Synthetic glossary. Candidate matches against the jurisdiction material shipped with the release. Not a legal applicability determination. No match does not show that no obligation exists.",
+  "concepts": [
+    {
+      "term": "Branch Code",
+      "category": "Identifier-like",
+      "definition": "A code that identifies a bank branch.",
+      "domain": "Operations",
+      "state": "NO_IMPACT_MATCH_IN_LOADED_CORPUS",
+      "corpus_sha256": "sha256:3adc15a2f7057e58494e0898ad743a489d1fe50acc9463d7162c7017e3852c0e",
+      "matches": []
+    },
+    {
+      "term": "Payment Card Number",
+      "category": "Identifier-like",
+      "definition": "The primary account number printed on a payment card issued to a customer.",
+      "domain": "Payments",
+      "state": "POTENTIALLY_IMPACTED",
+      "corpus_sha256": "sha256:3adc15a2f7057e58494e0898ad743a489d1fe50acc9463d7162c7017e3852c0e",
+      "matches": [
+        {
+          "citation": "CCPA Cal. Civ. Code §1798.100",
+          "jurisdiction": "US-California",
+          "matched_text": "personal information",
+          "reason": "The clause governs collection and use of a consumer's personal information. Protected health information held by a HIPAA covered entity is exempt from this law (Cal. Civ. Code §1798.146; Va. Code §59.1-576 C), so patient-record data is attributed to HIPAA instead.",
+          "clause_sha256": "bc5938a6dada078df6eeb85312e4d2e17595e62ef8a958fac18e90b8ee3cb367",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-01-01",
+          "pack": "ccpa"
+        },
+        {
+          "citation": "CCPA Cal. Civ. Code §1798.100(c)",
+          "jurisdiction": "US-California",
+          "matched_text": "personal information",
+          "reason": "The clause governs collection and use of a consumer's personal information. Protected health information held by a HIPAA covered entity is exempt from this law (Cal. Civ. Code §1798.146; Va. Code §59.1-576 C), so patient-record data is attributed to HIPAA instead.",
+          "clause_sha256": "820f3fc406330a988602e87ddf9488bfb202dc695a1dd4834a9c25ed8cef223e",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-01-01",
+          "pack": "ccpa"
+        },
+        {
+          "citation": "DPDPA Section 4",
+          "jurisdiction": "India",
+          "matched_text": "personal data",
+          "reason": "The clause governs processing and protection of digital personal data.",
+          "clause_sha256": "fd85e59a8a63bce39f1071bb411801ce3e3459708706211353676a1996c66874",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-01-01",
+          "pack": "dpdpa"
+        },
+        {
+          "citation": "DPDPA Section 8(6)",
+          "jurisdiction": "India",
+          "matched_text": "personal data",
+          "reason": "The clause governs processing and protection of digital personal data.",
+          "clause_sha256": "ed2cbe0cffaaf22a7d22f02dc3fd8a3753a4d80d43272de31a4def2fb47e220b",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-01-01",
+          "pack": "dpdpa"
+        },
+        {
+          "citation": "GDPR Art. 5(1)(c)",
+          "jurisdiction": "EU",
+          "matched_text": "Personal data",
+          "reason": "The clause governs processing of personal data; the concept identifies or describes a natural person.",
+          "clause_sha256": "33f3a20fa4ea1aa0f533befa383cf36ec0163a81c25b986d7478e6dc3e5bbcb0",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2018-05-25",
+          "pack": "gdpr"
+        },
+        {
+          "citation": "GDPR Art. 5(1)(f)",
+          "jurisdiction": "EU",
+          "matched_text": "Personal data",
+          "reason": "The clause governs processing of personal data; the concept identifies or describes a natural person.",
+          "clause_sha256": "9cbef77d762ba74f99c73a9d76b34f0c1a9d28887486a2de7e0be4c42b9ec017",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2018-05-25",
+          "pack": "gdpr"
+        },
+        {
+          "citation": "GDPR Art. 6(1)",
+          "jurisdiction": "EU",
+          "matched_text": "personal data",
+          "reason": "The clause governs processing of personal data; the concept identifies or describes a natural person.",
+          "clause_sha256": "d41c5f1055c4ed56192523b7f2dccb1cf01140b8f909752cbe31baf839c91283",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-01-01",
+          "pack": "gdpr"
+        },
+        {
+          "citation": "GLBA Customer financial privacy and safeguards",
+          "jurisdiction": "US-Federal",
+          "matched_text": "nonpublic personal information",
+          "reason": "The clause protects customers' nonpublic personal information, which includes account numbers.",
+          "clause_sha256": "a305a56c3178a313ca8a4ff808b36bdc8f3680f0d248f342478aaf4dc3af83ef",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-10-21",
+          "pack": "glba"
+        },
+        {
+          "citation": "GLBA Opt-out for sharing with non-affiliated third parties",
+          "jurisdiction": "US-Federal",
+          "matched_text": "nonpublic personal information",
+          "reason": "The clause protects customers' nonpublic personal information, which includes account numbers.",
+          "clause_sha256": "80e24a71939c352956db0affa390c69c6e21adbfc024a38e1be5f8e6a840b8e4",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-10-21",
+          "pack": "glba"
+        },
+        {
+          "citation": "GLBA Privacy notice and opt-out requirements",
+          "jurisdiction": "US-Federal",
+          "matched_text": "nonpublic personal information",
+          "reason": "The clause protects customers' nonpublic personal information, which includes account numbers.",
+          "clause_sha256": "051644787406c355f7e8625e3b792f1b3969b652e500fc0d8977154e735fc617",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-10-21",
+          "pack": "glba"
+        },
+        {
+          "citation": "PDPA Section 13",
+          "jurisdiction": "Singapore",
+          "matched_text": "personal data",
+          "reason": "The clause governs collection, use, disclosure and protection of personal data.",
+          "clause_sha256": "cacc1554c8161c34922b3ac990c5eb531e23a0deea0da466ac5d51ca833b2d21",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-01-01",
+          "pack": "pdpa"
+        },
+        {
+          "citation": "PDPA Section 24",
+          "jurisdiction": "Singapore",
+          "matched_text": "personal data",
+          "reason": "The clause governs collection, use, disclosure and protection of personal data.",
+          "clause_sha256": "eac0b3c3ebd98c98d434f41789acc2f107fb23677f3a2b33b680799c87017a31",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-01-01",
+          "pack": "pdpa"
+        },
+        {
+          "citation": "SEC Regulation S-P - Privacy of Consumer Financial Information (17 CFR 248)",
+          "jurisdiction": "US-Federal",
+          "matched_text": "nonpublic personal information",
+          "reason": "Regulation S-P covers customers' nonpublic personal information.",
+          "clause_sha256": "7fdadb97616b32c3748316613240f9b989a9be6fad193d089003ad5dbc0c28d2",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-10-21",
+          "pack": "sec"
+        },
+        {
+          "citation": "VCDPA Va. Code §59.1-576",
+          "jurisdiction": "US-Virginia",
+          "matched_text": "personal data",
+          "reason": "The clause governs a controller's processing and security of personal data. (VCDPA does not apply to data processed in the employment context, so employee data is not attributed to it.) Protected health information held by a HIPAA covered entity is exempt from this law (Cal. Civ. Code §1798.146; Va. Code §59.1-576 C), so patient-record data is attributed to HIPAA instead.",
+          "clause_sha256": "50fc26fc1f70996fbd5eb4d51b075b79a2c6ec5fb4f6af8f7f828ba97663d9fb",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-01-01",
+          "pack": "vcdpa"
+        },
+        {
+          "citation": "VCDPA Va. Code §59.1-577",
+          "jurisdiction": "US-Virginia",
+          "matched_text": "personal data",
+          "reason": "The clause governs a controller's processing and security of personal data. (VCDPA does not apply to data processed in the employment context, so employee data is not attributed to it.) Protected health information held by a HIPAA covered entity is exempt from this law (Cal. Civ. Code §1798.146; Va. Code §59.1-576 C), so patient-record data is attributed to HIPAA instead.",
+          "clause_sha256": "6c37b0d482375cb757b4e156668a338eabd34fd9047a377acf9255fdb69807be",
+          "standing": "CANDIDATE",
+          "applicability": "POTENTIAL_IMPACT_NOT_LEGAL_DETERMINATION",
+          "effective_date_in_pack": "2025-01-01",
+          "pack": "vcdpa"
+        }
+      ]
+    }
+  ],
+  "corpus": {
+    "corpus_sha256": "sha256:3adc15a2f7057e58494e0898ad743a489d1fe50acc9463d7162c7017e3852c0e",
+    "rules_version": "1.1.3",
+    "rules_sha256": "sha256:235c0103668d5f25c2d3801ca16137f70f0c633c70e89915d805b65998518c91",
+    "date_note": "effective_date_in_pack is the date recorded in the loaded pack. Confirm it against the current official text."
+  }
+}

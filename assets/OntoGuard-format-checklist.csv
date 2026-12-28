@@ -1,0 +1,103 @@
+﻿Direction,Category,Format,v1.89.474 profile,Export extension,Typical use,Required by your team,Sample verified,Entry type,Scope and conditions,Status
+Import,Documents & presentations,DOC,doc,,"Policies, agreements and operating procedures",,,Baseline profile,,Production
+Import,Documents & presentations,DOCX,docx,,"Policies, agreements and operating procedures",,,Baseline profile,,Production
+Import,Documents & presentations,HTML,html,,"Policies, agreements and operating procedures",,,Baseline profile,,Production
+Import,Documents & presentations,Markdown (MD),markdown,,"Policies, agreements and operating procedures",,,Baseline profile,,Production
+Import,Documents & presentations,PDF,pdf,,"Policies, agreements and operating procedures",,,Baseline profile,,Production
+Import,Documents & presentations,PPT,ppt,,"Policies, agreements and operating procedures",,,Baseline profile,,Production
+Import,Documents & presentations,PPTX,pptx,,"Policies, agreements and operating procedures",,,Baseline profile,,Production
+Import,Documents & presentations,Plain text (TXT),text,,"Policies, agreements and operating procedures",,,Baseline profile,,Production
+Import,Tables & structured data,CSV,csv,,"Data dictionaries, schemas and structured records",,,Baseline profile,,Production
+Import,Tables & structured data,JSON,json,,"Data dictionaries, schemas and structured records",,,Baseline profile,,Production
+Import,Tables & structured data,JSONL,jsonl,,"Data dictionaries, schemas and structured records",,,Baseline profile,,Production
+Import,Tables & structured data,XLS,xls,,"Data dictionaries, schemas and structured records",,,Baseline profile,,Production
+Import,Tables & structured data,XLSX,xlsx,,"Data dictionaries, schemas and structured records",,,Baseline profile,,Production
+Import,Tables & structured data,XML,xml,,"Data dictionaries, schemas and structured records",,,Baseline profile,,Production
+Import,Tables & structured data,YAML,yaml,,"Data dictionaries, schemas and structured records",,,Baseline profile,,Production
+Import,"Code, models & interfaces",DTSX,dtsx,,"Data pipelines, database definitions and interface models",,,Baseline profile,,Production
+Import,"Code, models & interfaces",GraphQL,graphql,,"Data pipelines, database definitions and interface models",,,Baseline profile,,Production
+Import,"Code, models & interfaces",Mermaid,mermaid,,"Data pipelines, database definitions and interface models",,,Baseline profile,,Production
+Import,"Code, models & interfaces",Protocol Buffers (.proto),protobuf,,"Data pipelines, database definitions and interface models",,,Baseline profile,,Production
+Import,"Code, models & interfaces",Protocol Buffers descriptor,protobuf_descriptor,,"Data pipelines, database definitions and interface models",,,Baseline profile,,Production
+Import,"Code, models & interfaces",PySpark,pyspark,,"Data pipelines, database definitions and interface models",,,Baseline profile,,Production
+Import,"Code, models & interfaces",Python,python,,"Data pipelines, database definitions and interface models",,,Baseline profile,,Production
+Import,"Code, models & interfaces",SQL,sql,,"Data pipelines, database definitions and interface models",,,Baseline profile,,Production
+Import,Ontologies & graph queries,OWL (bounded),bounded-owl,,"Reuse vocabulary, graph and constraint definitions",,,Baseline profile,,Production
+Import,Ontologies & graph queries,JSON-LD,jsonld,,"Reuse vocabulary, graph and constraint definitions",,,Baseline profile,,Production
+Import,Ontologies & graph queries,N-Quads,nquads,,"Reuse vocabulary, graph and constraint definitions",,,Baseline profile,,Production
+Import,Ontologies & graph queries,N-Triples,ntriples,,"Reuse vocabulary, graph and constraint definitions",,,Baseline profile,,Production
+Import,Ontologies & graph queries,OBO,obo,,"Reuse vocabulary, graph and constraint definitions",,,Baseline profile,,Production
+Import,Ontologies & graph queries,RDF/XML,rdfxml,,"Reuse vocabulary, graph and constraint definitions",,,Baseline profile,,Production
+Import,Ontologies & graph queries,SHACL Core,shacl-core,,"Reuse vocabulary, graph and constraint definitions",,,Baseline profile,,Production
+Import,Ontologies & graph queries,SPARQL,sparql,,"Reuse vocabulary, graph and constraint definitions",,,Baseline profile,,Production
+Import,Ontologies & graph queries,Turtle,turtle,,"Reuse vocabulary, graph and constraint definitions",,,Baseline profile,,Production
+Import,Images & scans,AVIF,avif,,Extract text from supported images using local OCR,,,Baseline profile,,Production
+Import,Images & scans,HEIF,heif,,Extract text from supported images using local OCR,,,Baseline profile,,Production
+Import,Images & scans,JPEG,jpeg,,Extract text from supported images using local OCR,,,Baseline profile,,Production
+Import,Images & scans,PNG,png,,Extract text from supported images using local OCR,,,Baseline profile,,Production
+Import,Images & scans,TIFF,tiff,,Extract text from supported images using local OCR,,,Baseline profile,,Production
+Import,Images & scans,WebP,webp,,Extract text from supported images using local OCR,,,Baseline profile,,Production
+Import,Audio,AAC,aac,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,AC-3,ac3,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,AIFF,aiff,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,ALAC,alac,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,CAF,caf,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,E-AC-3,eac3,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,FLAC,flac,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,M4A,m4a,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,M4B,m4b,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,MP3,mp3,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,Ogg,ogg,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,Opus,opus,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,TrueHD,truehd,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Audio,WAV,wav,,Extract speech using provisioned local recognition,,,Baseline profile,,Production
+Import,Video,AVI,avi,,Use supported audio tracks as source evidence,,,Baseline profile,,Production
+Import,Video,MKV,mkv,,Use supported audio tracks as source evidence,,,Baseline profile,,Production
+Import,Video,MOV,mov,,Use supported audio tracks as source evidence,,,Baseline profile,,Production
+Import,Video,MP4,mp4,,Use supported audio tracks as source evidence,,,Baseline profile,,Production
+Import,Video,WebM,webm,,Use supported audio tracks as source evidence,,,Baseline profile,,Production
+Import,Video,WMV,wmv,,Use supported audio tracks as source evidence,,,Baseline profile,,Production
+Import,Archives & compression,7-Zip,7z,,Process supported contents within archive limits,,,Baseline profile,,Production
+Import,Archives & compression,Bzip2,bzip2,,Process supported contents within archive limits,,,Baseline profile,,Production
+Import,Archives & compression,GZIP,gzip,,Process supported contents within archive limits,,,Baseline profile,,Production
+Import,Archives & compression,RAR,rar,,Process supported contents within archive limits,,,Baseline profile,,Production
+Import,Archives & compression,TAR,tar,,Process supported contents within archive limits,,,Baseline profile,,Production
+Import,Archives & compression,XZ,xz,,Process supported contents within archive limits,,,Baseline profile,,Production
+Import,Archives & compression,ZIP,zip,,Process supported contents within archive limits,,,Baseline profile,,Production
+Import,Archives & compression,Zstandard,zstd,,Process supported contents within archive limits,,,Baseline profile,,Production
+Export,Business review,XLSX,xlsx,xlsx,"Review terms in Excel, compare rows or distribute a report",,,Baseline export,,Production
+Export,Business review,CSV,csv,csv,"Review terms in Excel, compare rows or distribute a report",,,Baseline export,,Production
+Export,Business review,PDF,pdf,pdf,"Review terms in Excel, compare rows or distribute a report",,,Baseline export,,Production
+Export,Application integration,JSON,json,json,Supply data to applications and developer workflows,,,Baseline export,,Production
+Export,Application integration,JSONL,jsonl,jsonl,Supply data to applications and developer workflows,,,Baseline export,,Production
+Export,Application integration,Python,python,py,Supply data to applications and developer workflows,,,Baseline export,,Production
+Export,Knowledge graphs,JSON-LD,jsonld,jsonld,Publish linked data or work with graph queries,,,Baseline export,,Production
+Export,Knowledge graphs,Turtle,turtle,ttl,Publish linked data or work with graph queries,,,Baseline export,,Production
+Export,Knowledge graphs,RDF/XML,rdfxml,rdf,Publish linked data or work with graph queries,,,Baseline export,,Production
+Export,Knowledge graphs,OWL,owl,owl,Publish linked data or work with graph queries,,,Baseline export,,Production
+Export,Knowledge graphs,N-Triples,ntriples,nt,Publish linked data or work with graph queries,,,Baseline export,,Production
+Export,Knowledge graphs,N-Quads,nquads,nq,Publish linked data or work with graph queries,,,Baseline export,,Production
+Export,Knowledge graphs,SPARQL,sparql,rq,Publish linked data or work with graph queries,,,Baseline export,,Production
+Export,Visualization,GraphML,graphml,graphml,Exchange graph structure or share rendered views,,,Baseline export,,Production
+Export,Visualization,SVG,svg,svg,Exchange graph structure or share rendered views,,,Baseline export,,Production
+Export,Visualization,PNG,png,png,Exchange graph structure or share rendered views,,,Baseline export,,Production
+Export,Packaged delivery,Asset package,package,zip,Hand off the asset as a ZIP package,,,Baseline export,,Production
+Import,Security and software supply chain,CycloneDX SBOM and CBOM,"json, xml",,Production input through the JSON and XML profiles,,,File type using the profiles above,"Direction: Production input. Results leave in the 17 export formats. Files: CycloneDX JSON or XML. The recorded example uses version 1.6 JSON. What is kept: Components, algorithms, certificates, declared dependencies and their exact JSON or XML path, as the file states them. What defines the terms: Your glossary, asset dictionary or register supplied in the same run. Confirm first: Tool, version and the fields you rely on, using a sanitized sample.",Production
+Import,Security and software supply chain,SPDX SBOM,json,,Production input through the JSON profile,,,File type using the profiles above,"Direction: Production input. Results leave in the 17 export formats. Files: SPDX 2.3 JSON, as used in the recorded example. What is kept: Declared identifiers, package versions, license text and relationships with their source location. Confirm first: Fields your process depends on, using a sanitized sample.",Production
+Import,Security and software supply chain,SARIF 2.1.0 scan results,json,,Production input through the JSON profile,,,File type using the profiles above,"Direction: Input only. Files: SARIF 2.1.0 JSON. What is kept: Rules, results, declared levels and artifact locations as the scanning tool reported them. Boundary: A reported result is an observation. It does not show that a weakness was exploited.",Production
+Import,Security and software supply chain,Sanitized discovery exports,"csv, xlsx, json, xml",,"CSV, XLSX, JSON or XML from tools you already run",,,File type using the profiles above,"Direction: Input as tables or structured evidence. What is kept: Tool, run and record details that the export itself contains. Before you share: Remove private keys, credentials and tokens. Public certificate details and references are enough.",Production
+Import,Schemas and interfaces,JSON Schema,json,,"Titles, descriptions, types and required members",,,File type using the profiles above,Direction: Input. Described members become concepts with their exact JSON path.,Production
+Import,Schemas and interfaces,XML Schema (XSD),xml,,Annotated elements and types,,,File type using the profiles above,Direction: Input. Element documentation becomes a source definition. Confirm first: Imported and included schemas. Files with a document type definition are refused for safety.,Production
+Import,Schemas and interfaces,OpenAPI specifications,yaml,,Described schema properties from YAML,,,File type using the profiles above,Direction: Input. Described properties become concepts. The runtime does not call the API.,Production
+Import,Schemas and interfaces,AsyncAPI specifications,yaml,,Described message schemas from YAML,,,File type using the profiles above,Input. Titles and descriptions under component schemas become concepts.,Production
+Import,Schemas and interfaces,Avro schemas,json,,Documented records and fields,,,File type using the profiles above,Input. Record and field documentation becomes source definitions.,Production
+Import,Schemas and interfaces,GraphQL and Protocol Buffers,"graphql, protobuf, protobuf_descriptor",,Interface definitions and compiled descriptors,,,File type using the profiles above,Direction: Input.,Production
+Import,Architecture and data movement,SQL DDL,sql,,"Tables, keys, references and column comments",,,File type using the profiles above,Direction: Input. Declared keys support constructed definitions and relationships. Boundary: Stored routines and triggers are kept as statements. Their behavior is not interpreted.,Production
+Import,Architecture and data movement,UML class models (XMI),xml,,Classes with their documentation,,,File type using the profiles above,Direction: Input. Class comments become source definitions. Confirm first: The modeling tool and export version. Constraint rules are read as text and are not evaluated.,Production
+Import,Architecture and data movement,"SSIS packages, Mermaid, Python and PySpark","dtsx, mermaid, python, pyspark",,"Pipelines, diagrams and transformation code",,,File type using the profiles above,Direction: Input. Code is read and never run.,Production
+Import,Business sources,Data dictionaries and business glossaries,"xlsx, xls, csv, docx, pdf",,"Terms, definitions, owners and codes",,,File type using the profiles above,"Direction: Input. Exact sheet, cell, row or page stays attached to each definition.",Production
+Import,Business sources,Business process and policy descriptions,"docx, pdf, text, html, markdown",,"Roles, conditions, exceptions and steps in prose",,,File type using the profiles above,Direction: Input. Clauses are kept with their conditions. A written rule does not show that it was followed.,Production
+Import,Ontologies and vocabularies,FIBO and other industry ontologies,"turtle, rdfxml, bounded-owl",,Native classes and properties,,,File type using the profiles above,"Direction: Input. Native definitions and identifiers are preserved. Confirm first: Supply Turtle, or RDF/XML without a document type definition. Choose the modules you need.",Production
+Import,Ontologies and vocabularies,"RDF, OWL, SHACL Core, OBO and JSON-LD","rdfxml, turtle, ntriples, nquads, bounded-owl, shacl-core, obo, jsonld",,Formal vocabularies and constraints,,,File type using the profiles above,Boundary: Bounded profiles. Full OWL reasoning and executable SHACL extensions are outside them.,Production
+Import and export,Ontologies and vocabularies,SPARQL files,sparql,rq,"Query text in, starter query out",,,File type using the profiles above,Direction: A .rq file can be read or exported. Exchanging a query file is separate from running it.,Production
+API output,Governed outputs,Native Semantic Data Contracts,,,Field meaning and constraints through the API,,,File type using the profiles above,Direction: Output from a sealed revision through the API. Separate from: The 17 export formats and Decision Authorization policies.,Production

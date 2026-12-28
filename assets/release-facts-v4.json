@@ -1,75 +1,76 @@
 {
   "si": {
-    "release": "1.89.332",
+    "release": "1.89.474",
     "release_approved": true,
     "commercial_production_ready": true,
     "authorizes": false,
-    "counts": {
-      "constituted_concepts": 1362,
-      "relationships": 3434,
-      "exports": 17,
-      "xlsx_jsonl_core_mismatches": 0
-    },
-    "metrics": {
-      "established_definition_precision": {
-        "good": 279,
-        "n": 281,
-        "pct": 99.3
-      },
-      "candidate_definition_precision": {
-        "good": 37,
-        "n": 38,
-        "pct": 97.4
-      },
-      "domain_precision": {
-        "good": 334,
-        "n": 334,
-        "pct": 100.0
-      },
-      "category_accuracy": {
-        "good": 333,
-        "n": 333,
-        "pct": 100.0
-      },
-      "pdf_recall": {
-        "n": 14,
-        "pct": 92.9,
-        "present": 13
-      }
-    },
-    "structured_recall": {
-      "present_or_merged": 119,
-      "denominator": 121,
-      "pct": 98.3
-    },
     "native_profiles": [
+      "7z",
+      "aac",
+      "ac3",
+      "aiff",
+      "alac",
+      "avi",
+      "avif",
       "bounded-owl",
+      "bzip2",
+      "caf",
       "csv",
+      "doc",
       "docx",
       "dtsx",
+      "eac3",
+      "flac",
+      "graphql",
+      "gzip",
+      "heif",
+      "html",
       "jpeg",
       "json",
       "jsonl",
       "jsonld",
+      "m4a",
+      "m4b",
+      "markdown",
+      "mermaid",
+      "mkv",
+      "mov",
+      "mp3",
       "mp4",
       "nquads",
       "ntriples",
       "obo",
+      "ogg",
+      "opus",
       "pdf",
       "png",
+      "ppt",
       "pptx",
+      "protobuf",
+      "protobuf_descriptor",
       "pyspark",
       "python",
+      "rar",
       "rdfxml",
       "shacl-core",
+      "sparql",
       "sql",
+      "tar",
       "text",
+      "tiff",
+      "truehd",
       "turtle",
       "wav",
+      "webm",
+      "webp",
+      "wmv",
+      "xls",
       "xlsx",
       "xml",
+      "xz",
       "yaml",
-      "zip"
+      "zip",
+      "zstd"
     ],
     "export_formats": [
       "csv",
@@ -90,24 +91,14 @@
       "turtle",
       "xlsx"
     ],
-    "documented_api_paths": 157,
-    "qualification_scope": "Release-reported selected corpus and release engineer scoring. Residual semantic errors exist; not independent external review. Not a latency guarantee. Separate from synthetic site demonstration.",
-    "selected_source_tests": 1244,
-    "selected_installed_tests": 1244,
-    "commercial_gate": {
-      "passed": 20,
-      "total": 20
-    },
-    "same_host_replay_seconds": {
-      "parallel": 186.6,
-      "serial": 194.2,
-      "baseline_parallel": 234.2,
-      "baseline_serial": 235.4
-    },
-    "historical_inventory": {
-      "failed": 451,
-      "skipped": 52,
-      "scope": "Outside selected qualification campaign"
+    "documented_api_paths": 159,
+    "qualification_scope": "Standard production on the recorded host with verified dependencies. Project team scoring on material also used for corrections.",
+    "source_artifacts": {
+      "openapi.json": "ee02c378d2669f009180c1d31445216a7faf60ce1c9ecf978ae445928076d6b8",
+      "conformance/commercial_production_gate.json": "ab2ff636e1bf0a08f776f88b333749aee349dcd2ee29f6677686ba0c6cc38153",
+      "conformance/v189474_installed_format_qualification.json": "66b4f55e0e2bc45ecda491444061a28a05c1761019152eb54911c993f025b0e8",
+      "conformance/v189474_exports.json": "df44f6f1178f37982ae420322b8a45a04516ed34d87eda30fc90ef3ac9213394",
+      "RELEASE_NOTES_1_89_474.md": "43561d14aca11ab214a4d2152b6a6d03befdffbc30437ba9145d4d6719b3f6c8"
     }
   },
   "da": {

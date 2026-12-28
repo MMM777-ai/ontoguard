@@ -1,0 +1,234 @@
+{
+  "release": "1.89.474",
+  "scope": "Synthetic policy sentence and a synthetic customer-approved vocabulary. The certificate covers the interpretation of this sentence under that vocabulary. It is not proof that the policy is in force, a legal certification or permission to act.",
+  "source": "Treasury Manager may release the settlement file.",
+  "result": "FORMALLY_INTERPRETED",
+  "steps": [
+    "CANDIDATE",
+    "EVIDENCE_BOUND",
+    "FORMAL_INTERPRETATION_CERTIFIED",
+    "INDEPENDENTLY_VERIFIED",
+    "FORMALIZED",
+    "PROOF_CHECKED",
+    "GOVERNING"
+  ],
+  "certificate": {
+    "format": "og-fic-enterprise-envelope-v1",
+    "tenant_id": "example-bank",
+    "corpus_id": "treasury",
+    "source_id": "treasury-policy",
+    "source_content_hash": "sha256:4128f7833770588466cb03af19367be3367e69364a2052de722878ea10553fe4",
+    "evidence_ref": {
+      "source_id": "treasury-policy",
+      "content_hash": "sha256:4128f7833770588466cb03af19367be3367e69364a2052de722878ea10553fe4",
+      "span_start": 0,
+      "span_end": 49,
+      "quote": "Treasury Manager may release the settlement file.",
+      "span_hash": "sha256:4128f7833770588466cb03af19367be3367e69364a2052de722878ea10553fe4"
+    },
+    "profile": {
+      "grammar": "OG_ENTERPRISE_EN_V3",
+      "profile_id": "example-bank-treasury-v1",
+      "lexicon": [
+        {
+          "id": "r",
+          "type": "role",
+          "denotation": "urn:example:treasury-manager",
+          "surfaces": [
+            "Treasury Manager"
+          ]
+        },
+        {
+          "id": "a",
+          "type": "action",
+          "denotation": "release",
+          "surfaces": [
+            "release"
+          ]
+        },
+        {
+          "id": "o",
+          "type": "object",
+          "denotation": "urn:example:settlement-file",
+          "surfaces": [
+            "settlement file"
+          ]
+        }
+      ]
+    },
+    "profile_approval": {
+      "format": "og-fic-profile-approval-v1",
+      "tenant_id": "example-bank",
+      "corpus_id": "treasury",
+      "approved_by": "Synthetic approval for a recorded example",
+      "profile_hash": "d100ac1b57f7553d07c36dc4318262af161ab2e81167f457bad63a90405f4489",
+      "context_hash": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "sources": {
+        "treasury-policy": "sha256:4128f7833770588466cb03af19367be3367e69364a2052de722878ea10553fe4"
+      },
+      "valid_until": "2099-01-01T00:00:00Z",
+      "signature": {
+        "alg": "HMAC-SHA256",
+        "key_id": "example-approval-key",
+        "value": "hmac-sha256:b46f21a5fe958f7505a7d57025090a5efab3b63aee7dcca9bf1c3148e95acb19"
+      }
+    },
+    "certificate": {
+      "profile": "OG_ENTERPRISE_EN_V3",
+      "profile_id": "example-bank-treasury-v1",
+      "profile_hash": "d100ac1b57f7553d07c36dc4318262af161ab2e81167f457bad63a90405f4489",
+      "grammar_version": "og-fic-grammar-3",
+      "lexicon_version": "og-fic-lexicon-3",
+      "checker_version": "og-fic-checker-3",
+      "language_understanding_proved": false,
+      "external_truth_proved": false,
+      "lexicon_is_assumption": true,
+      "authorizes": false,
+      "rule_id": "R_MODAL_COMPOSITION",
+      "lexical_entries": [
+        {
+          "id": "r",
+          "type": "role",
+          "denotation": "urn:example:treasury-manager",
+          "surfaces": [
+            "Treasury Manager"
+          ]
+        },
+        {
+          "id": "a",
+          "type": "action",
+          "denotation": "release",
+          "surfaces": [
+            "release"
+          ]
+        },
+        {
+          "id": "o",
+          "type": "object",
+          "denotation": "urn:example:settlement-file",
+          "surfaces": [
+            "settlement file"
+          ]
+        }
+      ],
+      "logical_term": {
+        "modality": "PERMITTED",
+        "condition_form": null,
+        "condition": {
+          "literal": true
+        }
+      },
+      "proposition": {
+        "subject": "urn:example:treasury-manager",
+        "predicate": "permitted",
+        "object": "release urn:example:settlement-file",
+        "qualifiers": {
+          "modality": "PERMITTED",
+          "authority": "urn:example:treasury-manager",
+          "action": "release",
+          "logic": {
+            "literal": true
+          },
+          "deontic": {
+            "mode": "MAY",
+            "role": "urn:example:treasury-manager",
+            "action": "release",
+            "condition": {
+              "literal": true
+            }
+          }
+        },
+        "kind": "relation",
+        "polarity": "POSITIVE"
+      },
+      "status": "CERTIFIED",
+      "formal_interpretation_certified": true,
+      "source_text": "Treasury Manager may release the settlement file.",
+      "source_hash": "4128f7833770588466cb03af19367be3367e69364a2052de722878ea10553fe4",
+      "normalized_text": "Treasury Manager may release the settlement file",
+      "tokens": [
+        "Treasury",
+        "Manager",
+        "may",
+        "release",
+        "the",
+        "settlement",
+        "file"
+      ],
+      "context": {},
+      "context_hash": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "grammar_hash": "ed017d92a7ee15181708a8b68c78bc30771fc6cc54de537fd94bc1d99df581a4",
+      "lexicon_hash": "d100ac1b57f7553d07c36dc4318262af161ab2e81167f457bad63a90405f4489",
+      "decidable_fragment": "customer-declared-modal-relational-boolean-quantity-temporal-finite-quantifier-v3",
+      "semantic_steps": [
+        {
+          "rule": "lexicon",
+          "result": [
+            "r",
+            "a",
+            "o"
+          ]
+        },
+        {
+          "rule": "R_MODAL_COMPOSITION",
+          "result": {
+            "modality": "PERMITTED",
+            "condition_form": null,
+            "condition": {
+              "literal": true
+            }
+          }
+        },
+        {
+          "rule": "normalize",
+          "result": {
+            "subject": "urn:example:treasury-manager",
+            "predicate": "permitted",
+            "object": "release urn:example:settlement-file",
+            "qualifiers": {
+              "modality": "PERMITTED",
+              "authority": "urn:example:treasury-manager",
+              "action": "release",
+              "logic": {
+                "literal": true
+              },
+              "deontic": {
+                "mode": "MAY",
+                "role": "urn:example:treasury-manager",
+                "action": "release",
+                "condition": {
+                  "literal": true
+                }
+              }
+            },
+            "kind": "relation",
+            "polarity": "POSITIVE"
+          }
+        }
+      ],
+      "certificate_hash": "3d73f36addfa0c66f33c22baf996dfa62a8f6a045537522dc79e31e505363eec"
+    },
+    "runtime_version": "1.89.474",
+    "checker_identity": "og-fic-checker-3",
+    "grammar_hash": "ed017d92a7ee15181708a8b68c78bc30771fc6cc54de537fd94bc1d99df581a4",
+    "lexicon_hash": "d100ac1b57f7553d07c36dc4318262af161ab2e81167f457bad63a90405f4489",
+    "context_hash": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "authorizes": false,
+    "signature": {
+      "alg": "HMAC-SHA256",
+      "key_id": "oem-signing-key-1",
+      "value": "hmac-sha256:95f1b4e6f963850a2f5e4c41875c97cceb58cfea4a033e14528450ccbe6f719b"
+    }
+  },
+  "controls": [
+    {
+      "case": "Source hash changed after signing",
+      "result": "Refused: FIC runtime envelope signature invalid"
+    },
+    {
+      "case": "Treasury Manager should probably release the settlement file.",
+      "result": "Not certified. Kept as unknown.",
+      "admitted": 0
+    }
+  ]
+}
