@@ -12,6 +12,7 @@ if(f){
  let sending=false;
  const label=k=>f.elements[k].selectedOptions[0].textContent.trim();
  f.addEventListener('submit',e=>{
+  if(!navigator.onLine){e.preventDefault();status.textContent='You appear to be offline. Reconnect and try again, or email mark.starobinsky@ontoguard.ai.';return;}
   if(sending){e.preventDefault();return;}
   const org=f.elements.organization.value.replace(/[\r\n\x00-\x1f\x7f]/g,' ').trim();
   f.elements._subject.value='Website inquiry: '+label('product')+' / '+label('intent')+' | '+org;

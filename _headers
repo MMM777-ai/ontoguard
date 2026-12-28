@@ -65,3 +65,42 @@
 /README.md
   Content-Type: text/markdown; charset=utf-8
   Cache-Control: no-cache
+
+/semantic-explorer/advanced.html
+  X-Robots-Tag: noindex, follow
+/data/si-current-release.json
+  X-Robots-Tag: noindex, follow
+/semantic-explorer/guided-demo.js
+  Cache-Control: no-cache
+
+/semantic-explorer/data/*
+  X-Robots-Tag: noindex
+
+/semantic-explorer/data-v332/*
+  X-Robots-Tag: noindex
+
+/semantic-explorer/data-v332-rich/*
+  X-Robots-Tag: noindex
+
+/semantic-explorer/data-v332-lifecycle-r6/*
+  X-Robots-Tag: noindex
+
+/semantic-explorer/data-v332-lineage-r8/*
+  X-Robots-Tag: noindex
+
+/semantic-explorer/data-v332-micro-r5/*
+  X-Robots-Tag: noindex
+
+/semantic-explorer/native-contracts-r7/*
+  X-Robots-Tag: noindex
+
+/semantic-explorer/data-v474-security-inventory/*
+  X-Robots-Tag: noindex
+/assets/regulatory-citation-example.json
+  X-Robots-Tag: noindex, nofollow
+/semantic-explorer/explorer30.js
+  Cache-Control: no-cache
+/r30.css
+  Cache-Control: no-cache
+/assets/formal-interpretation-example.json
+  X-Robots-Tag: noindex, nofollow

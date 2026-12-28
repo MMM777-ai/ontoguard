@@ -1,0 +1,1 @@
+(()=>{const v=document.querySelector('.film28 video'),b=document.getElementById('play28');if(!v||!b)return;b.hidden=false;b.onclick=()=>v.play().catch(()=>{b.hidden=true;v.controls=true});v.onplay=()=>b.hidden=true;v.onended=()=>b.hidden=false;})();
